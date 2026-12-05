@@ -97,8 +97,10 @@ independent code review.
 | --- | --- |
 | [bib-library-check](https://github.com/bde-labs/bib-library-check) | Cross-checks BibTeX citations against a supplied CSL-JSON reference library |
 | [bps-layout-check](https://github.com/bde-labs/bps-layout-check) | Checks US Census Building Permits Survey county and place file layouts offline |
+| [epts-segment-check](https://github.com/bde-labs/epts-segment-check) | Checks that one saved football match's metadata, tracking, and events files agree |
 | [figure-evidence-check](https://github.com/bde-labs/figure-evidence-check) | Checks extracted numeric figure answers against supplied source page text |
 | [film-code-check](https://github.com/bde-labs/film-code-check) | Validates Sportscode-style film-tag XML files offline |
+| [geoid-check](https://github.com/bde-labs/geoid-check) | Checks Census place codes in a CSV for shape errors and county-list membership |
 | [report-check](https://github.com/bde-labs/report-check) | Verifies structured claims in a work report against supplied evidence files |
 | [statcast-csv-check](https://github.com/bde-labs/statcast-csv-check) | Checks local pitch-level CSV files, keys, and strike-zone geometry offline |
 | [timecode-check](https://github.com/bde-labs/timecode-check) | Validates drop-frame and non-drop-frame SMPTE timecode CSV clip lists |
