@@ -84,6 +84,7 @@ independent code review.
 | Repository | What it checks |
 | --- | --- |
 | [bib-library-check](https://github.com/bde-labs/bib-library-check) | Cross-checks BibTeX citations against a supplied CSL-JSON reference library |
+| [bps-layout-check](https://github.com/bde-labs/bps-layout-check) | Checks US Census Building Permits Survey county and place file layouts offline |
 | [figure-evidence-check](https://github.com/bde-labs/figure-evidence-check) | Checks extracted numeric figure answers against supplied source page text |
 | [film-code-check](https://github.com/bde-labs/film-code-check) | Validates Sportscode-style film-tag XML files offline |
 | [report-check](https://github.com/bde-labs/report-check) | Verifies structured claims in a work report against supplied evidence files |
