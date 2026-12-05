@@ -86,6 +86,7 @@ independent code review.
 | [flood-zone-check](https://github.com/bde-labs/flood-zone-check) | Field-consistency pre-check for flood-zone CSV records |
 | [hmda-lar-check](https://github.com/bde-labs/hmda-lar-check) | Offline format pre-check for HMDA LAR files targeting the 2026 FIG layout |
 | [ofx-statement-check](https://github.com/bde-labs/ofx-statement-check) | Offline structural and balance checker for OFX 2.x XML bank and credit-card statements |
+| [order-filter-check](https://github.com/bde-labs/order-filter-check) | Checks planned paper orders against a saved exchange rule snapshot |
 | [pain001-check](https://github.com/bde-labs/pain001-check) | Offline validator for ISO 20022 `pain.001` payment initiation XML files |
 
 ### Documents, Citations & Media
