@@ -41,6 +41,7 @@ independent code review.
 | [check-calibrate](https://github.com/bde-labs/check-calibrate) | Calibrates a project's `check` script against known-good and known-bad mutation fixtures |
 | [diff-secret-check](https://github.com/bde-labs/diff-secret-check) | Scans added lines in unified diffs for leaked credentials and token shapes |
 | [git-objectformat-check](https://github.com/bde-labs/git-objectformat-check) | Checks saved Git fixtures for SHA-1 versus SHA-256 object-id length and format agreement |
+| [worktree-strand-check](https://github.com/bde-labs/worktree-strand-check) | Lists local git worktrees and flags stranded commits, orphan detached HEADs, and dirty trees |
 | [hook-history-check](https://github.com/bde-labs/hook-history-check) | Inspects `git log -p` history or diffs for suspicious hook and config changes |
 | [image-label-scan](https://github.com/bde-labs/image-label-scan) | Checks saved container image metadata JSON for host-steering label keys |
 | [open-run-scan](https://github.com/bde-labs/open-run-scan) | Pre-open scan for auto-run repo triggers (`folderOpen` tasks, `prepare` hooks, etc.) |
