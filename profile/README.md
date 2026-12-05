@@ -82,6 +82,8 @@ independent code review.
 | --- | --- |
 | [apy-check](https://github.com/bde-labs/apy-check) | Checks stated APY on synthetic savings and CD files against Regulation DD appendix A |
 | [arm-reset-check](https://github.com/bde-labs/arm-reset-check) | Checks synthetic ARM index lookback, rate caps, payment recast, and notice dates |
+| [deed-closure-check](https://github.com/bde-labs/deed-closure-check) | Checks synthetic metes-and-bounds deed calls for curve geometry, closure, and area |
+| [deferral-limit-check](https://github.com/bde-labs/deferral-limit-check) | Rechecks synthetic 2026 and 2027 paycheck files against published retirement and HSA limits |
 | [deposit-cover-check](https://github.com/bde-labs/deposit-cover-check) | Rechecks synthetic household deposit lists against pinned deposit-insurance category limits |
 | [draw-request-check](https://github.com/bde-labs/draw-request-check) | Arithmetic and column-consistency checker for construction draw-request CSVs |
 | [dscr-noi-check](https://github.com/bde-labs/dscr-noi-check) | Rechecks made-up rental pro formas and small loans for NOI, debt service, and DSCR |
