@@ -43,6 +43,7 @@ independent code review.
 | [diff-secret-check](https://github.com/bde-labs/diff-secret-check) | Scans added lines in unified diffs for leaked credentials and token shapes |
 | [docstring-raises-check](https://github.com/bde-labs/docstring-raises-check) | Finds handlers that swallow exceptions a Python docstring says the function raises |
 | [epss-file-check](https://github.com/bde-labs/epss-file-check) | Checks a daily EPSS score CSV for header, row, rank, and series errors |
+| [feature-order-check](https://github.com/bde-labs/feature-order-check) | Predicts local Dev Container Feature install rounds without running a build |
 | [finding-closure-check](https://github.com/bde-labs/finding-closure-check) | Compares before and after SARIF logs so a quiet report cannot close a finding by itself |
 | [git-objectformat-check](https://github.com/bde-labs/git-objectformat-check) | Checks saved Git fixtures for SHA-1 versus SHA-256 object-id length and format agreement |
 | [worktree-strand-check](https://github.com/bde-labs/worktree-strand-check) | Lists local git worktrees and flags stranded commits, orphan detached HEADs, and dirty trees |
@@ -69,6 +70,7 @@ independent code review.
 | [erc1271-check](https://github.com/bde-labs/erc1271-check) | Static scan of Solidity and Vyper contracts for ERC-1271 `isValidSignature` pitfalls |
 | [erc6492-wrap-check](https://github.com/bde-labs/erc6492-wrap-check) | Checks ERC-6492 wrapped signatures and claimed verifier outcomes offline |
 | [history-contract-check](https://github.com/bde-labs/history-contract-check) | Check synthetic beacon-root and history-storage logs against the EIP-4788 and EIP-2935 rings |
+| [ibc-commit-check](https://github.com/bde-labs/ibc-commit-check) | Checks made-up IBC commitment packets for timeout, sequence, and acknowledgement rules |
 | [pg-hba-scan](https://github.com/bde-labs/pg-hba-scan) | Static checker for PostgreSQL `pg_hba.conf` (`trust`, weak auth, open CIDR, shadowed rules) |
 | [rls-migration-check](https://github.com/bde-labs/rls-migration-check) | Replays SQL migrations to flag missing RLS, always-true policies, and unsafe grants |
 | [sql-log-scan](https://github.com/bde-labs/sql-log-scan) | Offline triage scanner for SQL query logs flagging suspicious statement patterns |
@@ -87,6 +89,7 @@ independent code review.
 | [fiscal-sum-check](https://github.com/bde-labs/fiscal-sum-check) | Rechecks published totals in saved U.S. Treasury Fiscal Data API JSON files |
 | [flood-zone-check](https://github.com/bde-labs/flood-zone-check) | Field-consistency pre-check for flood-zone CSV records |
 | [hmda-lar-check](https://github.com/bde-labs/hmda-lar-check) | Offline format pre-check for HMDA LAR files targeting the 2026 FIG layout |
+| [irmaa-tier-check](https://github.com/bde-labs/irmaa-tier-check) | Checks CSV MAGI rows against the bundled 2027 IRMAA Part B and Part D tables |
 | [ofx-statement-check](https://github.com/bde-labs/ofx-statement-check) | Offline structural and balance checker for OFX 2.x XML bank and credit-card statements |
 | [order-filter-check](https://github.com/bde-labs/order-filter-check) | Checks planned paper orders against a saved exchange rule snapshot |
 | [pain001-check](https://github.com/bde-labs/pain001-check) | Offline validator for ISO 20022 `pain.001` payment initiation XML files |
@@ -101,6 +104,7 @@ independent code review.
 | [figure-evidence-check](https://github.com/bde-labs/figure-evidence-check) | Checks extracted numeric figure answers against supplied source page text |
 | [film-code-check](https://github.com/bde-labs/film-code-check) | Validates Sportscode-style film-tag XML files offline |
 | [geoid-check](https://github.com/bde-labs/geoid-check) | Checks Census place codes in a CSV for shape errors and county-list membership |
+| [hpxml-leakage-check](https://github.com/bde-labs/hpxml-leakage-check) | Checks an HPXML file for air-leakage and duct-leakage values used by home-energy models |
 | [report-check](https://github.com/bde-labs/report-check) | Verifies structured claims in a work report against supplied evidence files |
 | [statcast-csv-check](https://github.com/bde-labs/statcast-csv-check) | Checks local pitch-level CSV files, keys, and strike-zone geometry offline |
 | [timecode-check](https://github.com/bde-labs/timecode-check) | Validates drop-frame and non-drop-frame SMPTE timecode CSV clip lists |
