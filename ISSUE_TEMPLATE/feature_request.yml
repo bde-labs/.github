@@ -1,0 +1,23 @@
+name: Feature or rule idea
+description: Suggest a new check, output mode, format support, or usability improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What real-world bug, hazard, or workflow gap would this help catch?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the rule, CLI flag, or output you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: non_goals
+    attributes:
+      label: Edge cases or known limits (optional)
+      description: Any cases that should be explicitly out of scope or flagged as unknown?

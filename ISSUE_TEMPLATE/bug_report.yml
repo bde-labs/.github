@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a false positive, false negative, crash, or unexpected output
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the unexpected behavior and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal synthetic reproducer
+      description: Paste the command and a minimal synthetic input file (no real secrets or PII).
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Python / OS version
+      placeholder: "e.g., Python 3.12 on Ubuntu 24.04"
