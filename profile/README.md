@@ -56,6 +56,7 @@ independent code review.
 | --- | --- |
 | [asof-leak-check](https://github.com/bde-labs/asof-leak-check) | Flags look-ahead / point-in-time feature leakage in tabular datasets |
 | [bar-integrity-check](https://github.com/bde-labs/bar-integrity-check) | Checks OHLCV time-series bar CSVs for timestamp gaps, ordering, and arithmetic consistency |
+| [bolt12-offer-check](https://github.com/bde-labs/bolt12-offer-check) | Checks synthetic BOLT 12 offers offline for encoding, TLV, and field-rule errors |
 | [erc1271-check](https://github.com/bde-labs/erc1271-check) | Static scan of Solidity and Vyper contracts for ERC-1271 `isValidSignature` pitfalls |
 | [pg-hba-scan](https://github.com/bde-labs/pg-hba-scan) | Static checker for PostgreSQL `pg_hba.conf` (`trust`, weak auth, open CIDR, shadowed rules) |
 | [rls-migration-check](https://github.com/bde-labs/rls-migration-check) | Replays SQL migrations to flag missing RLS, always-true policies, and unsafe grants |
