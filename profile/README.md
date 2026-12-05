@@ -42,6 +42,7 @@ independent code review.
 | [dependabot-config-check](https://github.com/bde-labs/dependabot-config-check) | Checks a documented subset of Dependabot configuration options offline |
 | [diff-secret-check](https://github.com/bde-labs/diff-secret-check) | Scans added lines in unified diffs for leaked credentials and token shapes |
 | [docstring-raises-check](https://github.com/bde-labs/docstring-raises-check) | Finds handlers that swallow exceptions a Python docstring says the function raises |
+| [epss-file-check](https://github.com/bde-labs/epss-file-check) | Checks a daily EPSS score CSV for header, row, rank, and series errors |
 | [finding-closure-check](https://github.com/bde-labs/finding-closure-check) | Compares before and after SARIF logs so a quiet report cannot close a finding by itself |
 | [git-objectformat-check](https://github.com/bde-labs/git-objectformat-check) | Checks saved Git fixtures for SHA-1 versus SHA-256 object-id length and format agreement |
 | [worktree-strand-check](https://github.com/bde-labs/worktree-strand-check) | Lists local git worktrees and flags stranded commits, orphan detached HEADs, and dirty trees |
@@ -63,7 +64,9 @@ independent code review.
 | [asof-leak-check](https://github.com/bde-labs/asof-leak-check) | Flags look-ahead / point-in-time feature leakage in tabular datasets |
 | [bar-integrity-check](https://github.com/bde-labs/bar-integrity-check) | Checks OHLCV time-series bar CSVs for timestamp gaps, ordering, and arithmetic consistency |
 | [bolt12-offer-check](https://github.com/bde-labs/bolt12-offer-check) | Checks synthetic BOLT 12 offers offline for encoding, TLV, and field-rule errors |
+| [data-streams-report-check](https://github.com/bde-labs/data-streams-report-check) | Checks made-up decoded Chainlink Data Streams v3 reports for feed, time, price band, and replay rules |
 | [erc1271-check](https://github.com/bde-labs/erc1271-check) | Static scan of Solidity and Vyper contracts for ERC-1271 `isValidSignature` pitfalls |
+| [erc6492-wrap-check](https://github.com/bde-labs/erc6492-wrap-check) | Checks ERC-6492 wrapped signatures and claimed verifier outcomes offline |
 | [pg-hba-scan](https://github.com/bde-labs/pg-hba-scan) | Static checker for PostgreSQL `pg_hba.conf` (`trust`, weak auth, open CIDR, shadowed rules) |
 | [rls-migration-check](https://github.com/bde-labs/rls-migration-check) | Replays SQL migrations to flag missing RLS, always-true policies, and unsafe grants |
 | [sql-log-scan](https://github.com/bde-labs/sql-log-scan) | Offline triage scanner for SQL query logs flagging suspicious statement patterns |
@@ -77,6 +80,7 @@ independent code review.
 | [arm-reset-check](https://github.com/bde-labs/arm-reset-check) | Checks synthetic ARM index lookback, rate caps, payment recast, and notice dates |
 | [deposit-cover-check](https://github.com/bde-labs/deposit-cover-check) | Rechecks synthetic household deposit lists against pinned deposit-insurance category limits |
 | [draw-request-check](https://github.com/bde-labs/draw-request-check) | Arithmetic and column-consistency checker for construction draw-request CSVs |
+| [dscr-noi-check](https://github.com/bde-labs/dscr-noi-check) | Rechecks made-up rental pro formas and small loans for NOI, debt service, and DSCR |
 | [fee-tolerance-check](https://github.com/bde-labs/fee-tolerance-check) | Offline arithmetic tolerance checker for synthetic loan-estimate vs. closing-disclosure CSVs |
 | [fiscal-sum-check](https://github.com/bde-labs/fiscal-sum-check) | Rechecks published totals in saved U.S. Treasury Fiscal Data API JSON files |
 | [flood-zone-check](https://github.com/bde-labs/flood-zone-check) | Field-consistency pre-check for flood-zone CSV records |
