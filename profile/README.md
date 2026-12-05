@@ -71,6 +71,7 @@ independent code review.
 
 | Repository | What it checks |
 | --- | --- |
+| [apy-check](https://github.com/bde-labs/apy-check) | Checks stated APY on synthetic savings and CD files against Regulation DD appendix A |
 | [draw-request-check](https://github.com/bde-labs/draw-request-check) | Arithmetic and column-consistency checker for construction draw-request CSVs |
 | [fee-tolerance-check](https://github.com/bde-labs/fee-tolerance-check) | Offline arithmetic tolerance checker for synthetic loan-estimate vs. closing-disclosure CSVs |
 | [fiscal-sum-check](https://github.com/bde-labs/fiscal-sum-check) | Rechecks published totals in saved U.S. Treasury Fiscal Data API JSON files |
