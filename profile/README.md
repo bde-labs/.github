@@ -41,6 +41,8 @@ independent code review.
 | [check-calibrate](https://github.com/bde-labs/check-calibrate) | Calibrates a project's `check` script against known-good and known-bad mutation fixtures |
 | [dependabot-config-check](https://github.com/bde-labs/dependabot-config-check) | Checks a documented subset of Dependabot configuration options offline |
 | [diff-secret-check](https://github.com/bde-labs/diff-secret-check) | Scans added lines in unified diffs for leaked credentials and token shapes |
+| [docstring-raises-check](https://github.com/bde-labs/docstring-raises-check) | Finds handlers that swallow exceptions a Python docstring says the function raises |
+| [finding-closure-check](https://github.com/bde-labs/finding-closure-check) | Compares before and after SARIF logs so a quiet report cannot close a finding by itself |
 | [git-objectformat-check](https://github.com/bde-labs/git-objectformat-check) | Checks saved Git fixtures for SHA-1 versus SHA-256 object-id length and format agreement |
 | [worktree-strand-check](https://github.com/bde-labs/worktree-strand-check) | Lists local git worktrees and flags stranded commits, orphan detached HEADs, and dirty trees |
 | [hook-history-check](https://github.com/bde-labs/hook-history-check) | Inspects `git log -p` history or diffs for suspicious hook and config changes |
@@ -72,6 +74,8 @@ independent code review.
 | Repository | What it checks |
 | --- | --- |
 | [apy-check](https://github.com/bde-labs/apy-check) | Checks stated APY on synthetic savings and CD files against Regulation DD appendix A |
+| [arm-reset-check](https://github.com/bde-labs/arm-reset-check) | Checks synthetic ARM index lookback, rate caps, payment recast, and notice dates |
+| [deposit-cover-check](https://github.com/bde-labs/deposit-cover-check) | Rechecks synthetic household deposit lists against pinned deposit-insurance category limits |
 | [draw-request-check](https://github.com/bde-labs/draw-request-check) | Arithmetic and column-consistency checker for construction draw-request CSVs |
 | [fee-tolerance-check](https://github.com/bde-labs/fee-tolerance-check) | Offline arithmetic tolerance checker for synthetic loan-estimate vs. closing-disclosure CSVs |
 | [fiscal-sum-check](https://github.com/bde-labs/fiscal-sum-check) | Rechecks published totals in saved U.S. Treasury Fiscal Data API JSON files |
