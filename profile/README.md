@@ -64,6 +64,7 @@ independent code review.
 | [alt-layout-check](https://github.com/bde-labs/alt-layout-check) | Checks synthetic Solana v0 transactions and address lookup tables offline |
 | [asof-leak-check](https://github.com/bde-labs/asof-leak-check) | Flags look-ahead / point-in-time feature leakage in tabular datasets |
 | [bar-integrity-check](https://github.com/bde-labs/bar-integrity-check) | Checks OHLCV time-series bar CSVs for timestamp gaps, ordering, and arithmetic consistency |
+| [beacon-balance-check](https://github.com/bde-labs/beacon-balance-check) | Offline recheck of synthetic Ethereum validator balances against consensus formulas |
 | [bolt12-offer-check](https://github.com/bde-labs/bolt12-offer-check) | Checks synthetic BOLT 12 offers offline for encoding, TLV, and field-rule errors |
 | [data-streams-report-check](https://github.com/bde-labs/data-streams-report-check) | Checks made-up decoded Chainlink Data Streams v3 reports for feed, time, price band, and replay rules |
 | [erc1155-uri-check](https://github.com/bde-labs/erc1155-uri-check) | Checks an ERC-1155 uri template, a token-ID list, and a metadata folder offline |
@@ -71,6 +72,7 @@ independent code review.
 | [erc6492-wrap-check](https://github.com/bde-labs/erc6492-wrap-check) | Checks ERC-6492 wrapped signatures and claimed verifier outcomes offline |
 | [history-contract-check](https://github.com/bde-labs/history-contract-check) | Check synthetic beacon-root and history-storage logs against the EIP-4788 and EIP-2935 rings |
 | [ibc-commit-check](https://github.com/bde-labs/ibc-commit-check) | Checks made-up IBC commitment packets for timeout, sequence, and acknowledgement rules |
+| [log-index-check](https://github.com/bde-labs/log-index-check) | Checks a saved Ethereum block JSON dump for log index order and bloom consistency |
 | [pg-hba-scan](https://github.com/bde-labs/pg-hba-scan) | Static checker for PostgreSQL `pg_hba.conf` (`trust`, weak auth, open CIDR, shadowed rules) |
 | [rls-migration-check](https://github.com/bde-labs/rls-migration-check) | Replays SQL migrations to flag missing RLS, always-true policies, and unsafe grants |
 | [sql-log-scan](https://github.com/bde-labs/sql-log-scan) | Offline triage scanner for SQL query logs flagging suspicious statement patterns |
@@ -82,6 +84,7 @@ independent code review.
 | --- | --- |
 | [apy-check](https://github.com/bde-labs/apy-check) | Checks stated APY on synthetic savings and CD files against Regulation DD appendix A |
 | [arm-reset-check](https://github.com/bde-labs/arm-reset-check) | Checks synthetic ARM index lookback, rate caps, payment recast, and notice dates |
+| [assessment-cap-check](https://github.com/bde-labs/assessment-cap-check) | Offline check of synthetic parcel values against Texas, California, and Florida assessment caps |
 | [deed-closure-check](https://github.com/bde-labs/deed-closure-check) | Checks synthetic metes-and-bounds deed calls for curve geometry, closure, and area |
 | [deferral-limit-check](https://github.com/bde-labs/deferral-limit-check) | Rechecks synthetic 2026 and 2027 paycheck files against published retirement and HSA limits |
 | [deposit-cover-check](https://github.com/bde-labs/deposit-cover-check) | Rechecks synthetic household deposit lists against pinned deposit-insurance category limits |
@@ -89,7 +92,9 @@ independent code review.
 | [dscr-noi-check](https://github.com/bde-labs/dscr-noi-check) | Rechecks made-up rental pro formas and small loans for NOI, debt service, and DSCR |
 | [fee-tolerance-check](https://github.com/bde-labs/fee-tolerance-check) | Offline arithmetic tolerance checker for synthetic loan-estimate vs. closing-disclosure CSVs |
 | [fiscal-sum-check](https://github.com/bde-labs/fiscal-sum-check) | Rechecks published totals in saved U.S. Treasury Fiscal Data API JSON files |
+| [fix-frame-check](https://github.com/bde-labs/fix-frame-check) | Checks FIX `tag=value` log framing, `BodyLength`, `CheckSum`, and data fields |
 | [flood-zone-check](https://github.com/bde-labs/flood-zone-check) | Field-consistency pre-check for flood-zone CSV records |
+| [heloc-statement-check](https://github.com/bde-labs/heloc-statement-check) | Rechecks synthetic HELOC statement finance charge, APR, roll-forward, and recast payment |
 | [hmda-lar-check](https://github.com/bde-labs/hmda-lar-check) | Offline format pre-check for HMDA LAR files targeting the 2026 FIG layout |
 | [irmaa-tier-check](https://github.com/bde-labs/irmaa-tier-check) | Checks CSV MAGI rows against the bundled 2027 IRMAA Part B and Part D tables |
 | [ofx-statement-check](https://github.com/bde-labs/ofx-statement-check) | Offline structural and balance checker for OFX 2.x XML bank and credit-card statements |
@@ -102,11 +107,14 @@ independent code review.
 | --- | --- |
 | [bib-library-check](https://github.com/bde-labs/bib-library-check) | Cross-checks BibTeX citations against a supplied CSL-JSON reference library |
 | [bps-layout-check](https://github.com/bde-labs/bps-layout-check) | Checks US Census Building Permits Survey county and place file layouts offline |
+| [chars-table-check](https://github.com/bde-labs/chars-table-check) | Offline layout and arithmetic checker for U.S. Census Characteristics of New Housing tables |
 | [epts-segment-check](https://github.com/bde-labs/epts-segment-check) | Checks that one saved football match's metadata, tracking, and events files agree |
+| [ffmetadata-chapter-check](https://github.com/bde-labs/ffmetadata-chapter-check) | Checks an FFmpeg `ffmetadata` chapter file and prints the chapter table in seconds |
 | [figure-evidence-check](https://github.com/bde-labs/figure-evidence-check) | Checks extracted numeric figure answers against supplied source page text |
 | [film-code-check](https://github.com/bde-labs/film-code-check) | Validates Sportscode-style film-tag XML files offline |
 | [geoid-check](https://github.com/bde-labs/geoid-check) | Checks Census place codes in a CSV for shape errors and county-list membership |
 | [hpxml-leakage-check](https://github.com/bde-labs/hpxml-leakage-check) | Checks an HPXML file for air-leakage and duct-leakage values used by home-energy models |
+| [listing-inventory-check](https://github.com/bde-labs/listing-inventory-check) | Checks synthetic housing inventory CSV files for counts, fractions, and quality flags |
 | [report-check](https://github.com/bde-labs/report-check) | Verifies structured claims in a work report against supplied evidence files |
 | [statcast-csv-check](https://github.com/bde-labs/statcast-csv-check) | Checks local pitch-level CSV files, keys, and strike-zone geometry offline |
 | [timecode-check](https://github.com/bde-labs/timecode-check) | Validates drop-frame and non-drop-frame SMPTE timecode CSV clip lists |
