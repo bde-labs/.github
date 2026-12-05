@@ -65,6 +65,7 @@ independent code review.
 | [bar-integrity-check](https://github.com/bde-labs/bar-integrity-check) | Checks OHLCV time-series bar CSVs for timestamp gaps, ordering, and arithmetic consistency |
 | [bolt12-offer-check](https://github.com/bde-labs/bolt12-offer-check) | Checks synthetic BOLT 12 offers offline for encoding, TLV, and field-rule errors |
 | [data-streams-report-check](https://github.com/bde-labs/data-streams-report-check) | Checks made-up decoded Chainlink Data Streams v3 reports for feed, time, price band, and replay rules |
+| [erc1155-uri-check](https://github.com/bde-labs/erc1155-uri-check) | Checks an ERC-1155 uri template, a token-ID list, and a metadata folder offline |
 | [erc1271-check](https://github.com/bde-labs/erc1271-check) | Static scan of Solidity and Vyper contracts for ERC-1271 `isValidSignature` pitfalls |
 | [erc6492-wrap-check](https://github.com/bde-labs/erc6492-wrap-check) | Checks ERC-6492 wrapped signatures and claimed verifier outcomes offline |
 | [pg-hba-scan](https://github.com/bde-labs/pg-hba-scan) | Static checker for PostgreSQL `pg_hba.conf` (`trust`, weak auth, open CIDR, shadowed rules) |
