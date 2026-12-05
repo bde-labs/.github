@@ -39,6 +39,7 @@ independent code review.
 | Repository | What it checks |
 | --- | --- |
 | [check-calibrate](https://github.com/bde-labs/check-calibrate) | Calibrates a project's `check` script against known-good and known-bad mutation fixtures |
+| [dependabot-config-check](https://github.com/bde-labs/dependabot-config-check) | Checks a documented subset of Dependabot configuration options offline |
 | [diff-secret-check](https://github.com/bde-labs/diff-secret-check) | Scans added lines in unified diffs for leaked credentials and token shapes |
 | [git-objectformat-check](https://github.com/bde-labs/git-objectformat-check) | Checks saved Git fixtures for SHA-1 versus SHA-256 object-id length and format agreement |
 | [worktree-strand-check](https://github.com/bde-labs/worktree-strand-check) | Lists local git worktrees and flags stranded commits, orphan detached HEADs, and dirty trees |
@@ -55,6 +56,8 @@ independent code review.
 
 | Repository | What it checks |
 | --- | --- |
+| [abi-selector-check](https://github.com/bde-labs/abi-selector-check) | Checks Solidity ABI selectors and event topics with Keccak-256 offline |
+| [alt-layout-check](https://github.com/bde-labs/alt-layout-check) | Checks synthetic Solana v0 transactions and address lookup tables offline |
 | [asof-leak-check](https://github.com/bde-labs/asof-leak-check) | Flags look-ahead / point-in-time feature leakage in tabular datasets |
 | [bar-integrity-check](https://github.com/bde-labs/bar-integrity-check) | Checks OHLCV time-series bar CSVs for timestamp gaps, ordering, and arithmetic consistency |
 | [bolt12-offer-check](https://github.com/bde-labs/bolt12-offer-check) | Checks synthetic BOLT 12 offers offline for encoding, TLV, and field-rule errors |
@@ -84,6 +87,7 @@ independent code review.
 | [figure-evidence-check](https://github.com/bde-labs/figure-evidence-check) | Checks extracted numeric figure answers against supplied source page text |
 | [film-code-check](https://github.com/bde-labs/film-code-check) | Validates Sportscode-style film-tag XML files offline |
 | [report-check](https://github.com/bde-labs/report-check) | Verifies structured claims in a work report against supplied evidence files |
+| [statcast-csv-check](https://github.com/bde-labs/statcast-csv-check) | Checks local pitch-level CSV files, keys, and strike-zone geometry offline |
 | [timecode-check](https://github.com/bde-labs/timecode-check) | Validates drop-frame and non-drop-frame SMPTE timecode CSV clip lists |
 | [transcript-quote-check](https://github.com/bde-labs/transcript-quote-check) | Verifies quoted excerpts in Markdown against a WebVTT (`.vtt`) transcript |
 
