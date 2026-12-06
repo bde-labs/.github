@@ -38,6 +38,8 @@ independent code review.
 
 | Repository | What it checks |
 | --- | --- |
+| [copilot-pr-activity-check](https://github.com/bde-labs/copilot-pr-activity-check) | Checks saved Copilot pull request activity data offline |
+| [ctrf-report-check](https://github.com/bde-labs/ctrf-report-check) | Checks CTRF test report structure, counts, and timing |
 | [check-calibrate](https://github.com/bde-labs/check-calibrate) | Calibrates a project's `check` script against known-good and known-bad mutation fixtures |
 | [dependabot-config-check](https://github.com/bde-labs/dependabot-config-check) | Checks a documented subset of Dependabot configuration options offline |
 | [diff-secret-check](https://github.com/bde-labs/diff-secret-check) | Scans added lines in unified diffs for leaked credentials and token shapes |
@@ -84,6 +86,7 @@ independent code review.
 
 | Repository | What it checks |
 | --- | --- |
+| [cll-county-file-check](https://github.com/bde-labs/cll-county-file-check) | Checks county conforming loan limit CSV files for shape and arithmetic errors |
 | [efw2-file-check](https://github.com/bde-labs/efw2-file-check) | Checks the structure and totals of SSA EFW2 wage files offline |
 | [apy-check](https://github.com/bde-labs/apy-check) | Checks stated APY on synthetic savings and CD files against Regulation DD appendix A |
 | [arm-reset-check](https://github.com/bde-labs/arm-reset-check) | Checks synthetic ARM index lookback, rate caps, payment recast, and notice dates |
