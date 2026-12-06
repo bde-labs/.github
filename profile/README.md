@@ -63,6 +63,7 @@ independent code review.
 
 | Repository | What it checks |
 | --- | --- |
+| [create2-address-check](https://github.com/bde-labs/create2-address-check) | Checks CREATE2 addresses, checksums, hashing mistakes, and minimal proxy bytes offline |
 | [clamm-position-check](https://github.com/bde-labs/clamm-position-check) | Checks concentrated-liquidity position snapshots and fee growth offline |
 | [deposit-data-check](https://github.com/bde-labs/deposit-data-check) | Validates synthetic Ethereum staking deposit data offline |
 | [abi-selector-check](https://github.com/bde-labs/abi-selector-check) | Checks Solidity ABI selectors and event topics with Keccak-256 offline |
