@@ -226,8 +226,10 @@ independent code review.
 | [mcp-shot-code-check](https://github.com/bde-labs/mcp-shot-code-check) | Offline validator for Match Charting Project tennis CSV structure, shot-code grammar, serve pairs, and winner parity. |
 | [mic-ref-check](https://github.com/bde-labs/mic-ref-check) | Offline checker for trade Market Identifier Codes (MICs) against a local ISO 10383 registry CSV. |
 | [min-check](https://github.com/bde-labs/min-check) | Offline validator for synthetic 18-digit Mortgage Identification Numbers (MINs), check digits, and Org ID membership. |
+| [nfip-premium-check](https://github.com/bde-labs/nfip-premium-check) | Check flood insurance premium arithmetic in synthetic declarations. |
 | [nfl-pbp-check](https://github.com/bde-labs/nfl-pbp-check) | Offline consistency checker for synthetic 372-column nflverse-format play-by-play CSV files. |
 | [nrc-table-check](https://github.com/bde-labs/nrc-table-check) | Offline consistency checker for U.S. Census New Residential Construction (NRC) permits, starts, and completions CSV tables. |
+| [osv-record-check](https://github.com/bde-labs/osv-record-check) | Check one saved OSV JSON record for schema 1.9.3 field rules. |
 | [psbt2-field-check](https://github.com/bde-labs/psbt2-field-check) | Offline validator for BIP-370 PSBT version 2 structure, required and forbidden fields, value bounds, and locktime rules. |
 | [ptc-reconcile-check](https://github.com/bde-labs/ptc-reconcile-check) | Offline checker for synthetic Form 8962 Premium Tax Credit worksheets (2025-2026) and Table 2 verification. |
 | [qof-test-check](https://github.com/bde-labs/qof-test-check) | Offline arithmetic checker for synthetic Form 8996 Qualified Opportunity Fund 90% asset test, penalty, and improvement schedules. |
