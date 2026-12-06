@@ -120,6 +120,119 @@ independent code review.
 | [timecode-check](https://github.com/bde-labs/timecode-check) | Validates drop-frame and non-drop-frame SMPTE timecode CSV clip lists |
 | [transcript-quote-check](https://github.com/bde-labs/transcript-quote-check) | Verifies quoted excerpts in Markdown against a WebVTT (`.vtt`) transcript |
 
+### More public tools
+
+| Repository | What it checks |
+| --- | --- |
+| [45l-credit-check](https://github.com/bde-labs/45l-credit-check) | Offline checker for synthetic IRC section 45L credit worksheets and ENERGY STAR program versions. |
+| [ach-file-check](https://github.com/bde-labs/ach-file-check) | Offline checker for synthetic US ACH payment files in the NACHA fixed-width layout. |
+| [acp-trace-check](https://github.com/bde-labs/acp-trace-check) | Offline checker for saved Agent Client Protocol v1 JSON-line recordings. |
+| [actions-policy-check](https://github.com/bde-labs/actions-policy-check) | Predict which GitHub Actions references a saved allow, block, and pin policy would block. |
+| [adverse-action-check](https://github.com/bde-labs/adverse-action-check) | Offline checker for synthetic credit-decision logs against Regulation B notice rules. |
+| [agent-card-check](https://github.com/bde-labs/agent-card-check) | Offline structure check for synthetic A2A v1.0 Agent Card JSON files. |
+| [agent-feedback-check](https://github.com/bde-labs/agent-feedback-check) | Offline checker for synthetic ERC-8004 agent registration, feedback rows, and summary math. |
+| [aigc-label-check](https://github.com/bde-labs/aigc-label-check) | Offline linter for saved GB 45438-2025 AI-content metadata label strings and carrier locations. |
+| [apr-tolerance-check](https://github.com/bde-labs/apr-tolerance-check) | Offline actuarial check that a disclosed closed-end APR is inside Regulation Z Appendix J tolerance. |
+| [art50-marking-check](https://github.com/bde-labs/art50-marking-check) | Offline checker for synthetic AI-content marking plans against voluntary EU Article 50 Code measures. |
+| [async-vault-check](https://github.com/bde-labs/async-vault-check) | Offline shape check for an ERC-7540 vault ABI and its ERC-165 interface ids. |
+| [auth-tuple-check](https://github.com/bde-labs/auth-tuple-check) | Offline check of synthetic EIP-7702 authorization tuples before they are signed. |
+| [bcs-canon-check](https://github.com/bde-labs/bcs-canon-check) | Offline checker for canonical Binary Canonical Serialization (BCS) bytes against declared schemas. |
+| [bitcoin-uri-check](https://github.com/bde-labs/bitcoin-uri-check) | Offline checker for synthetic bitcoin: payment links against BIP 321. |
+| [blob-fee-check](https://github.com/bde-labs/blob-fee-check) | Offline recheck of synthetic Ethereum blob-fee headers against a declared chainspec. |
+| [bolt11-check](https://github.com/bde-labs/bolt11-check) | Offline BOLT 11 Lightning invoice decoder and validator with secp256k1 signature recovery. |
+| [bond-accrual-check](https://github.com/bde-labs/bond-accrual-check) | Offline recheck of synthetic bond confirmations, accrued interest, and dirty totals. |
+| [bot-signature-check](https://github.com/bde-labs/bot-signature-check) | Offline checker for HTTP message signatures on synthetic web bot requests. |
+| [bundle-shape-check](https://github.com/bde-labs/bundle-shape-check) | Offline lint of a synthetic Solana bundle's size, duplicates, tip, and ordering. |
+| [buydown-ipc-check](https://github.com/bde-labs/buydown-ipc-check) | Offline recheck of synthetic temporary rate buydowns, concession caps, and LTV. |
+| [c2pa-state-check](https://github.com/bde-labs/c2pa-state-check) | Derive C2PA Valid or Trusted state from saved validation status codes. |
+| [c30-release-check](https://github.com/bde-labs/c30-release-check) | Offline checker for U.S. Census C30 construction spending release workbooks, text, and time series. |
+| [cache-trace-check](https://github.com/bde-labs/cache-trace-check) | Offline recheck of synthetic multi-hop HTTP cache traces and stated decisions. |
+| [cam-recon-check](https://github.com/bde-labs/cam-recon-check) | Offline recheck of a synthetic commercial lease CAM reconciliation. |
+| [caption-pair-check](https://github.com/bde-labs/caption-pair-check) | Compare one SRT file and one WebVTT file for the same captions, times, and words. |
+| [card-repayment-check](https://github.com/bde-labs/card-repayment-check) | Offline checker for synthetic credit card statement repayment disclosures and excess payment allocations. |
+| [card-yaml-check](https://github.com/bde-labs/card-yaml-check) | Offline validator for synthetic Hugging Face model and dataset card YAML front matter and eval files. |
+| [cashout-ltv-check](https://github.com/bde-labs/cashout-ltv-check) | Recheck synthetic conventional cash-out LTV, CLTV, HCLTV, and seasoning clocks. |
+| [cctp-message-check](https://github.com/bde-labs/cctp-message-check) | Offline checker for synthetic CCTP V2 emitted and attested message pairs and receive contexts. |
+| [claude-settings-check](https://github.com/bde-labs/claude-settings-check) | Lint a Claude Code settings.json for permission rules and hook matchers that never match. |
+| [clob-order-check](https://github.com/bde-labs/clob-order-check) | Recheck a synthetic prediction-market order, book, and response offline. |
+| [closing-proration-check](https://github.com/bde-labs/closing-proration-check) | Recheck synthetic closing-sheet per diem, prepaid days, and prorations. |
+| [cobertura-report-check](https://github.com/bde-labs/cobertura-report-check) | Combine saved Cobertura XML reports and count each source line once. |
+| [codeowners-check](https://github.com/bde-labs/codeowners-check) | Offline linter, owner resolver, and diff checker for GitHub and GitLab CODEOWNERS files. |
+| [coinsurance-check](https://github.com/bde-labs/coinsurance-check) | Check made-up commercial property claim worksheets for coinsurance, deductible order, and agreed-value arithmetic. |
+| [condo-project-check](https://github.com/bde-labs/condo-project-check) | Recompute made-up condo project eligibility tests and flag a questionnaire that states the wrong result. |
+| [conversion-gain-check](https://github.com/bde-labs/conversion-gain-check) | Recheck the arithmetic and replacement deadline on a made-up involuntary-conversion worksheet. |
+| [cot-legacy-check](https://github.com/bde-labs/cot-legacy-check) | Offline checker for CFTC Legacy Futures Only Commitments of Traders (COT) row identities, weekly changes, and release dates. |
+| [csv-formula-scan](https://github.com/bde-labs/csv-formula-scan) | Report CSV cells that a spreadsheet may treat as a formula, without editing the file. |
+| [cvss-score-check](https://github.com/bde-labs/cvss-score-check) | Offline CVSS v3.1 vector parser and Base/Temporal score and severity band verifier. |
+| [da-row-check](https://github.com/bde-labs/da-row-check) | Check made-up digital-asset sale rows against the written IRS 2026 Form 1099-DA box rules. |
+| [dst-xmp-check](https://github.com/bde-labs/dst-xmp-check) | Check synthetic XMP files for IPTC Digital Source Type and 2025.1 AI field shape. |
+| [dti-rule-check](https://github.com/bde-labs/dti-rule-check) | Recheck made-up borrower files for front-end and back-end ratios under one declared agency. |
+| [ears-csv-check](https://github.com/bde-labs/ears-csv-check) | Check Texas EARS-style appraisal roll CSV files for quotes, lengths, and record shape. |
+| [ec-fields-check](https://github.com/bde-labs/ec-fields-check) | Offline field, opening, diagram, and elevation consistency checker for FEMA Elevation Certificate JSON records. |
+| [env-file-compat-check](https://github.com/bde-labs/env-file-compat-check) | Compare how Docker, Compose, Node, python-dotenv, and POSIX sh read one .env file. |
+| [envelope-ua-check](https://github.com/bde-labs/envelope-ua-check) | Recheck made-up house takeoffs against a declared energy-code envelope table. |
+| [erc6909-replay-check](https://github.com/bde-labs/erc6909-replay-check) | Offline ERC-6909 eth_getLogs replayer and balance, allowance, operator, and supply invariant checker. |
+| [erc7579-exec-check](https://github.com/bde-labs/erc7579-exec-check) | Offline ERC-7579 execution mode and packed/batch calldata decoder and bounds checker. |
+| [escrow-analysis-check](https://github.com/bde-labs/escrow-analysis-check) | Check one 12-month mortgage escrow projection against Regulation X aggregate rules. |
+| [estimated-tax-check](https://github.com/bde-labs/estimated-tax-check) | Check a made-up Form 2210 estimated-tax penalty against IRC section 6654. |
+| [etf-site-check](https://github.com/bde-labs/etf-site-check) | Check made-up ETF website files against the daily items in SEC Rule 6c-11. |
+| [facts-asof-check](https://github.com/bde-labs/facts-asof-check) | Check one saved SEC company-facts JSON file for shape, vintage, and as-of visibility. |
+| [fcpxml-grid-check](https://github.com/bde-labs/fcpxml-grid-check) | Check Final Cut Pro XML timeline times against the sequence frame grid. |
+| [ff-factor-file-check](https://github.com/bde-labs/ff-factor-file-check) | Check a saved research-factor CSV for layout, keys, values, and annual identities. |
+| [fha-mip-check](https://github.com/bde-labs/fha-mip-check) | Check made-up FHA loans against the published upfront and annual MIP chart. |
+| [fit-container-check](https://github.com/bde-labs/fit-container-check) | Check the header, CRCs, records, and file chain of a Garmin FIT file. |
+| [flex-mod-check](https://github.com/bde-labs/flex-mod-check) | Check a made-up worksheet against the five-step Flex Modification waterfall. |
+| [form-1098-check](https://github.com/bde-labs/form-1098-check) | Check made-up Form 1098 mortgage-interest records against the stated IRS box rules. |
+| [form-8606-check](https://github.com/bde-labs/form-8606-check) | Check synthetic Form 8606 Part I and Part II worksheet arithmetic. |
+| [gift-exclusion-check](https://github.com/bde-labs/gift-exclusion-check) | Check a made-up family gift ledger against annual-exclusion and split-gift rules. |
+| [gosum-check](https://github.com/bde-labs/gosum-check) | Offline checker for Go go.sum checksum formatting, module/go.mod pairing, conflicting hashes, and h1 dirhash computation. |
+| [hecm-proceeds-check](https://github.com/bde-labs/hecm-proceeds-check) | Recheck made-up FHA HECM quotes for claim amount, principal limit, and upfront costs. |
+| [hl-order-wire-check](https://github.com/bde-labs/hl-order-wire-check) | Offline checker for unsigned exchange order wire envelopes, price and size grids, flags, and nonce windows. |
+| [hls-playlist-check](https://github.com/bde-labs/hls-playlist-check) | Check one HLS playlist for RFC 8216 structure rules and for local-file URIs. |
+| [hmda-demographic-check](https://github.com/bde-labs/hmda-demographic-check) | Encode made-up HMDA forms and check demographic row codes against the 2026 filing guide. |
+| [hoepa-trigger-check](https://github.com/bde-labs/hoepa-trigger-check) | Test whether a made-up mortgage meets the federal HOEPA high-cost triggers. |
+| [home-sale-exclusion-check](https://github.com/bde-labs/home-sale-exclusion-check) | Check made-up section 121 home-sale worksheets for ownership, use, and exclusion arithmetic. |
+| [hpi-master-check](https://github.com/bde-labs/hpi-master-check) | Check a saved FHFA House Price Index master CSV for row shape, base period, and series gaps. |
+| [hpml-escrow-check](https://github.com/bde-labs/hpml-escrow-check) | Check whether a made-up mortgage is a higher-priced mortgage loan and which escrow rules apply. |
+| [hud-income-limit-check](https://github.com/bde-labs/hud-income-limit-check) | Check a HUD Section 8 income-limit workbook for size math, order, and year-over-year caps. |
+| [hvs-table-check](https://github.com/bde-labs/hvs-table-check) | Check a Census Housing Vacancy Survey Table 8 workbook for inventory sums and published rates. |
+| [ibond-rate-check](https://github.com/bde-labs/ibond-rate-check) | Offline checker for Series I savings bond inflation and composite rate arithmetic, holding periods, and purchase limits. |
+| [imsc-text-check](https://github.com/bde-labs/imsc-text-check) | Offline static subset checker for UTF-8 TTML subtitles targeting IMSC 1.3 Text Profile and EBU-TT-D 1.0.1. |
+| [info-return-check](https://github.com/bde-labs/info-return-check) | Offline checker for published 2026 and 2027 federal 1099-NEC, 1099-MISC, and 1099-K reporting thresholds on synthetic CSV rows. |
+| [installment-sale-check](https://github.com/bde-labs/installment-sale-check) | Check made-up Form 6252 installment-sale worksheets for line math, gross profit, and deferred-tax interest. |
+| [instruction-chain-check](https://github.com/bde-labs/instruction-chain-check) | List the Codex and Copilot instruction files that apply to one path in a described tree. |
+| [intent-order-check](https://github.com/bde-labs/intent-order-check) | Offline checker for synthetic ERC-7683 intent orders, ERC-7930 address envelopes, framed ABI values, and dependency plans. |
+| [intraday-margin-check](https://github.com/bde-labs/intraday-margin-check) | Recheck one account-day of margin arithmetic against the FINRA Rule 4210 minimums. |
+| [jv-waterfall-check](https://github.com/bde-labs/jv-waterfall-check) | Recheck a joint-venture distribution waterfall tier by tier, to the cent. |
+| [lease-schedule-check](https://github.com/bde-labs/lease-schedule-check) | Recheck a lessee lease schedule against ASC 842 classification and payment math. |
+| [lending-risk-check](https://github.com/bde-labs/lending-risk-check) | Recheck made-up Aave-style and Comet-style lending risk numbers from local JSON. |
+| [lfs-pointer-check](https://github.com/bde-labs/lfs-pointer-check) | Offline Git LFS pointer and Batch API request/response validator modeling git lfs pointer --check and --strict. |
+| [lien-deadline-check](https://github.com/bde-labs/lien-deadline-check) | Check made-up Texas construction lien notice, affidavit, and reserve dates from local JSON. |
+| [lihtc-rent-check](https://github.com/bde-labs/lihtc-rent-check) | Recheck made-up affordable-housing rent limits and applicable fractions from local JSON. |
+| [like-kind-exchange-check](https://github.com/bde-labs/like-kind-exchange-check) | Recheck made-up section 1031 exchange deadlines and Form 8824 lines from local JSON. |
+| [llpa-check](https://github.com/bde-labs/llpa-check) | Recheck made-up loan-level price adjustment grids and stacked fees from local JSON. |
+| [loss-draft-check](https://github.com/bde-labs/loss-draft-check) | Check mortgage insurance loss-draft repair draws against one restated rule set. |
+| [lossmit-timeline-check](https://github.com/bde-labs/lossmit-timeline-check) | Check mortgage servicing dates against Regulation X loss-mitigation timing rules. |
+| [loudness-report-check](https://github.com/bde-labs/loudness-report-check) | Compare delivery-report loudness claims with an ITU-R BS.1770-5 measurement of a local WAV. |
+| [luld-band-check](https://github.com/bde-labs/luld-band-check) | Recheck US equity Limit Up-Limit Down bands from local settings and events. |
+| [mcp-shot-code-check](https://github.com/bde-labs/mcp-shot-code-check) | Offline validator for Match Charting Project tennis CSV structure, shot-code grammar, serve pairs, and winner parity. |
+| [mic-ref-check](https://github.com/bde-labs/mic-ref-check) | Offline checker for trade Market Identifier Codes (MICs) against a local ISO 10383 registry CSV. |
+| [min-check](https://github.com/bde-labs/min-check) | Offline validator for synthetic 18-digit Mortgage Identification Numbers (MINs), check digits, and Org ID membership. |
+| [nfl-pbp-check](https://github.com/bde-labs/nfl-pbp-check) | Offline consistency checker for synthetic 372-column nflverse-format play-by-play CSV files. |
+| [nrc-table-check](https://github.com/bde-labs/nrc-table-check) | Offline consistency checker for U.S. Census New Residential Construction (NRC) permits, starts, and completions CSV tables. |
+| [psbt2-field-check](https://github.com/bde-labs/psbt2-field-check) | Offline validator for BIP-370 PSBT version 2 structure, required and forbidden fields, value bounds, and locktime rules. |
+| [ptc-reconcile-check](https://github.com/bde-labs/ptc-reconcile-check) | Offline checker for synthetic Form 8962 Premium Tax Credit worksheets (2025-2026) and Table 2 verification. |
+| [qof-test-check](https://github.com/bde-labs/qof-test-check) | Offline arithmetic checker for synthetic Form 8996 Qualified Opportunity Fund 90% asset test, penalty, and improvement schedules. |
+| [retro-plays-check](https://github.com/bde-labs/retro-plays-check) | Offline checker for synthetic Retrosheet-format play-by-play CSV rows and optional gameinfo reconciliation. |
+| [sarif-upload-check](https://github.com/bde-labs/sarif-upload-check) | Offline checker for selected SARIF properties in GitHub code scanning uploads. |
+| [sbe-layout-check](https://github.com/bde-labs/sbe-layout-check) | Offline schema validator, layout checker, and hex message decoder for synthetic FIX SBE 1.0 fixtures. |
+| [scte35-event-check](https://github.com/bde-labs/scte35-event-check) | Offline checker for synthetic SCTE 35 Part 1 and Part 2 cue messages, CRC framing, and event counters. |
+| [security-id-check](https://github.com/bde-labs/security-id-check) | Offline validator for synthetic ISIN, CUSIP, FIGI, and SEDOL security identifier records in CSV or JSON. |
+| [spdx-doc-check](https://github.com/bde-labs/spdx-doc-check) | Offline checker for synthetic SPDX 2.3.1 JSON SBOM files with optional CISA 2026 field presence reporting. |
+| [trec-days-check](https://github.com/bde-labs/trec-days-check) | Offline deadline calculator and verifier for synthetic Texas TREC form 20-19 paragraph 5 contract dates. |
+| [vex-statement-check](https://github.com/bde-labs/vex-statement-check) | Offline completeness and consistency checker for OpenVEX 0.2.0 and CSAF 2.0/2.1 VEX documents. |
+| [voucher-rent-check](https://github.com/bde-labs/voucher-rent-check) | Offline verifier for synthetic HUD Housing Choice Voucher income, TTP, HAP, and 40% cap calculations. |
+
 ## Get involved
 
 Have an idea for a new check, hit a real-world edge case, or want to collaborate
