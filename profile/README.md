@@ -38,6 +38,7 @@ independent code review.
 
 | Repository | What it checks |
 | --- | --- |
+| [dpop-proof-check](https://github.com/bde-labs/dpop-proof-check) | Checks OAuth DPoP request transcripts offline |
 | [copilot-pr-activity-check](https://github.com/bde-labs/copilot-pr-activity-check) | Checks saved Copilot pull request activity data offline |
 | [ctrf-report-check](https://github.com/bde-labs/ctrf-report-check) | Checks CTRF test report structure, counts, and timing |
 | [check-calibrate](https://github.com/bde-labs/check-calibrate) | Calibrates a project's `check` script against known-good and known-bad mutation fixtures |
