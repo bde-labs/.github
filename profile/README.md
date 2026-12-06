@@ -60,6 +60,8 @@ independent code review.
 
 | Repository | What it checks |
 | --- | --- |
+| [clamm-position-check](https://github.com/bde-labs/clamm-position-check) | Checks concentrated-liquidity position snapshots and fee growth offline |
+| [deposit-data-check](https://github.com/bde-labs/deposit-data-check) | Validates synthetic Ethereum staking deposit data offline |
 | [abi-selector-check](https://github.com/bde-labs/abi-selector-check) | Checks Solidity ABI selectors and event topics with Keccak-256 offline |
 | [alt-layout-check](https://github.com/bde-labs/alt-layout-check) | Checks synthetic Solana v0 transactions and address lookup tables offline |
 | [asof-leak-check](https://github.com/bde-labs/asof-leak-check) | Flags look-ahead / point-in-time feature leakage in tabular datasets |
@@ -82,6 +84,7 @@ independent code review.
 
 | Repository | What it checks |
 | --- | --- |
+| [efw2-file-check](https://github.com/bde-labs/efw2-file-check) | Checks the structure and totals of SSA EFW2 wage files offline |
 | [apy-check](https://github.com/bde-labs/apy-check) | Checks stated APY on synthetic savings and CD files against Regulation DD appendix A |
 | [arm-reset-check](https://github.com/bde-labs/arm-reset-check) | Checks synthetic ARM index lookback, rate caps, payment recast, and notice dates |
 | [assessment-cap-check](https://github.com/bde-labs/assessment-cap-check) | Offline check of synthetic parcel values against Texas, California, and Florida assessment caps |
