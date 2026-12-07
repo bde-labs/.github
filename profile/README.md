@@ -218,6 +218,7 @@ independent code review.
 | [home-sale-exclusion-check](https://github.com/bde-labs/home-sale-exclusion-check) | Check made-up section 121 home-sale worksheets for ownership, use, and exclusion arithmetic. |
 | [hpi-master-check](https://github.com/bde-labs/hpi-master-check) | Check a saved FHFA House Price Index master CSV for row shape, base period, and series gaps. |
 | [hpml-escrow-check](https://github.com/bde-labs/hpml-escrow-check) | Check whether a made-up mortgage is a higher-priced mortgage loan and which escrow rules apply. |
+| [http-frame-check](https://github.com/bde-labs/http-frame-check) | Offline RFC 9112 checker that finds where a saved HTTP/1.1 message ends and lists request-smuggling signals. |
 | [hud-income-limit-check](https://github.com/bde-labs/hud-income-limit-check) | Check a HUD Section 8 income-limit workbook for size math, order, and year-over-year caps. |
 | [hvs-table-check](https://github.com/bde-labs/hvs-table-check) | Check a Census Housing Vacancy Survey Table 8 workbook for inventory sums and published rates. |
 | [ibond-rate-check](https://github.com/bde-labs/ibond-rate-check) | Offline checker for Series I savings bond inflation and composite rate arithmetic, holding periods, and purchase limits. |
@@ -235,6 +236,7 @@ independent code review.
 | [lihtc-rent-check](https://github.com/bde-labs/lihtc-rent-check) | Recheck made-up affordable-housing rent limits and applicable fractions from local JSON. |
 | [like-kind-exchange-check](https://github.com/bde-labs/like-kind-exchange-check) | Recheck made-up section 1031 exchange deadlines and Form 8824 lines from local JSON. |
 | [llpa-check](https://github.com/bde-labs/llpa-check) | Recheck made-up loan-level price adjustment grids and stacked fees from local JSON. |
+| [lm-eval-results-check](https://github.com/bde-labs/lm-eval-results-check) | Offline arithmetic consistency checker for lm-evaluation-harness results.json accuracy, standard error, and group-mean scores. |
 | [loss-draft-check](https://github.com/bde-labs/loss-draft-check) | Check mortgage insurance loss-draft repair draws against one restated rule set. |
 | [lossmit-timeline-check](https://github.com/bde-labs/lossmit-timeline-check) | Check mortgage servicing dates against Regulation X loss-mitigation timing rules. |
 | [loudness-report-check](https://github.com/bde-labs/loudness-report-check) | Compare delivery-report loudness claims with an ITU-R BS.1770-5 measurement of a local WAV. |
@@ -242,6 +244,7 @@ independent code review.
 | [mcp-shot-code-check](https://github.com/bde-labs/mcp-shot-code-check) | Offline validator for Match Charting Project tennis CSV structure, shot-code grammar, serve pairs, and winner parity. |
 | [mic-ref-check](https://github.com/bde-labs/mic-ref-check) | Offline checker for trade Market Identifier Codes (MICs) against a local ISO 10383 registry CSV. |
 | [min-check](https://github.com/bde-labs/min-check) | Offline validator for synthetic 18-digit Mortgage Identification Numbers (MINs), check digits, and Org ID membership. |
+| [mlbom-check](https://github.com/bde-labs/mlbom-check) | Checks CycloneDX machine learning bills of materials for internal consistency. |
 | [nfip-premium-check](https://github.com/bde-labs/nfip-premium-check) | Check flood insurance premium arithmetic in synthetic declarations. |
 | [nfl-pbp-check](https://github.com/bde-labs/nfl-pbp-check) | Offline consistency checker for synthetic 372-column nflverse-format play-by-play CSV files. |
 | [nrc-table-check](https://github.com/bde-labs/nrc-table-check) | Offline consistency checker for U.S. Census New Residential Construction (NRC) permits, starts, and completions CSV tables. |
