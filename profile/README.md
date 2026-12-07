@@ -150,6 +150,8 @@ independent code review.
 | [art50-marking-check](https://github.com/bde-labs/art50-marking-check) | Offline checker for synthetic AI-content marking plans against voluntary EU Article 50 Code measures. |
 | [async-vault-check](https://github.com/bde-labs/async-vault-check) | Offline shape check for an ERC-7540 vault ABI and its ERC-165 interface ids. |
 | [auth-tuple-check](https://github.com/bde-labs/auth-tuple-check) | Offline check of synthetic EIP-7702 authorization tuples before they are signed. |
+| [base-enc-check](https://github.com/bde-labs/base-enc-check) | Strict RFC 4648 checker for base64, base64url, base32, base32hex and hex strings: alphabet, padding and pad bits. |
+| [batch-file-check](https://github.com/bde-labs/batch-file-check) | Offline validator and ID reconciler for OpenAI and Anthropic batch API request and result files. |
 | [bcs-canon-check](https://github.com/bde-labs/bcs-canon-check) | Offline checker for canonical Binary Canonical Serialization (BCS) bytes against declared schemas. |
 | [bitcoin-uri-check](https://github.com/bde-labs/bitcoin-uri-check) | Offline checker for synthetic bitcoin: payment links against BIP 321. |
 | [blob-fee-check](https://github.com/bde-labs/blob-fee-check) | Offline recheck of synthetic Ethereum blob-fee headers against a declared chainspec. |
@@ -254,6 +256,11 @@ independent code review.
 | [security-id-check](https://github.com/bde-labs/security-id-check) | Offline validator for synthetic ISIN, CUSIP, FIGI, and SEDOL security identifier records in CSV or JSON. |
 | [spdx-doc-check](https://github.com/bde-labs/spdx-doc-check) | Offline checker for synthetic SPDX 2.3.1 JSON SBOM files with optional CISA 2026 field presence reporting. |
 | [trec-days-check](https://github.com/bde-labs/trec-days-check) | Offline deadline calculator and verifier for synthetic Texas TREC form 20-19 paragraph 5 contract dates. |
+| [uuid-check](https://github.com/bde-labs/uuid-check) | Offline RFC 9562 UUID parser and list checker: versions, timestamps, name-based rebuilds and errata-corrected vectors. |
+| [va-loan-math-check](https://github.com/bde-labs/va-loan-math-check) | Offline recheck of VA home-loan math on JSON loan files: funding fee, guaranty and entitlement, down payment and residual income. |
+| [value-acceptance-check](https://github.com/bde-labs/value-acceptance-check) | Offline checker for mortgage casefile CSV rows against Fannie Mae value acceptance (appraisal waiver) exclusions and exercise steps. |
+| [vault-rounding-check](https://github.com/bde-labs/vault-rounding-check) | Offline checker that redoes ERC-4626 vault share and asset conversions in exact integers and flags rounding in the wrong direction. |
+| [verify-scope-check](https://github.com/bde-labs/verify-scope-check) | Offline checker that labels an agent's 'it works' claims as backed, proxy-only or unbacked from a JSON Lines event timeline. |
 | [vex-statement-check](https://github.com/bde-labs/vex-statement-check) | Offline completeness and consistency checker for OpenVEX 0.2.0 and CSAF 2.0/2.1 VEX documents. |
 | [voucher-rent-check](https://github.com/bde-labs/voucher-rent-check) | Offline verifier for synthetic HUD Housing Choice Voucher income, TTP, HAP, and 40% cap calculations. |
 
