@@ -245,12 +245,15 @@ independent code review.
 | [mic-ref-check](https://github.com/bde-labs/mic-ref-check) | Offline checker for trade Market Identifier Codes (MICs) against a local ISO 10383 registry CSV. |
 | [min-check](https://github.com/bde-labs/min-check) | Offline validator for synthetic 18-digit Mortgage Identification Numbers (MINs), check digits, and Org ID membership. |
 | [mlbom-check](https://github.com/bde-labs/mlbom-check) | Checks CycloneDX machine learning bills of materials for internal consistency. |
+| [moldudp-gap-check](https://github.com/bde-labs/moldudp-gap-check) | Offline checker for recorded MoldUDP64 packets: sequence gaps and ITCH message lengths. |
 | [nfip-premium-check](https://github.com/bde-labs/nfip-premium-check) | Check flood insurance premium arithmetic in synthetic declarations. |
 | [nfl-pbp-check](https://github.com/bde-labs/nfl-pbp-check) | Offline consistency checker for synthetic 372-column nflverse-format play-by-play CSV files. |
 | [nrc-table-check](https://github.com/bde-labs/nrc-table-check) | Offline consistency checker for U.S. Census New Residential Construction (NRC) permits, starts, and completions CSV tables. |
+| [oracle-config-check](https://github.com/bde-labs/oracle-config-check) | Offline checker for oracle configuration files and common wiring errors. |
 | [osv-record-check](https://github.com/bde-labs/osv-record-check) | Check one saved OSV JSON record for schema 1.9.3 field rules. |
 | [psbt2-field-check](https://github.com/bde-labs/psbt2-field-check) | Offline validator for BIP-370 PSBT version 2 structure, required and forbidden fields, value bounds, and locktime rules. |
 | [ptc-reconcile-check](https://github.com/bde-labs/ptc-reconcile-check) | Offline checker for synthetic Form 8962 Premium Tax Credit worksheets (2025-2026) and Table 2 verification. |
+| [punycode-check](https://github.com/bde-labs/punycode-check) | Strict offline RFC 3492 Punycode codec and RFC 5890/5891 A-label, U-label and domain-name checker. |
 | [qof-test-check](https://github.com/bde-labs/qof-test-check) | Offline arithmetic checker for synthetic Form 8996 Qualified Opportunity Fund 90% asset test, penalty, and improvement schedules. |
 | [retro-plays-check](https://github.com/bde-labs/retro-plays-check) | Offline checker for synthetic Retrosheet-format play-by-play CSV rows and optional gameinfo reconciliation. |
 | [sarif-upload-check](https://github.com/bde-labs/sarif-upload-check) | Offline checker for selected SARIF properties in GitHub code scanning uploads. |
