@@ -49,6 +49,7 @@ independent code review.
 | [feature-order-check](https://github.com/bde-labs/feature-order-check) | Predicts local Dev Container Feature install rounds without running a build |
 | [finding-closure-check](https://github.com/bde-labs/finding-closure-check) | Compares before and after SARIF logs so a quiet report cannot close a finding by itself |
 | [git-objectformat-check](https://github.com/bde-labs/git-objectformat-check) | Checks saved Git fixtures for SHA-1 versus SHA-256 object-id length and format agreement |
+| [ixdtf-timestamp-check](https://github.com/bde-labs/ixdtf-timestamp-check) | Validates RFC 9557 IXDTF and RFC 3339 timestamps, critical tags, and zoneinfo offsets offline |
 | [worktree-strand-check](https://github.com/bde-labs/worktree-strand-check) | Lists local git worktrees and flags stranded commits, orphan detached HEADs, and dirty trees |
 | [hook-history-check](https://github.com/bde-labs/hook-history-check) | Inspects `git log -p` history or diffs for suspicious hook and config changes |
 | [image-label-scan](https://github.com/bde-labs/image-label-scan) | Checks saved container image metadata JSON for host-steering label keys |
@@ -80,7 +81,9 @@ independent code review.
 | [erc6492-wrap-check](https://github.com/bde-labs/erc6492-wrap-check) | Checks ERC-6492 wrapped signatures and claimed verifier outcomes offline |
 | [history-contract-check](https://github.com/bde-labs/history-contract-check) | Check synthetic beacon-root and history-storage logs against the EIP-4788 and EIP-2935 rings |
 | [ibc-commit-check](https://github.com/bde-labs/ibc-commit-check) | Checks made-up IBC commitment packets for timeout, sequence, and acknowledgement rules |
+| [json-patch-check](https://github.com/bde-labs/json-patch-check) | Validates and atomically simulates JSON Pointer, JSON Patch, and JSON Merge Patch documents offline |
 | [log-index-check](https://github.com/bde-labs/log-index-check) | Checks a saved Ethereum block JSON dump for log index order and bloom consistency |
+| [namespace-slot-check](https://github.com/bde-labs/namespace-slot-check) | Checks synthetic upgradeable-contract storage namespace constants offline |
 | [pg-hba-scan](https://github.com/bde-labs/pg-hba-scan) | Static checker for PostgreSQL `pg_hba.conf` (`trust`, weak auth, open CIDR, shadowed rules) |
 | [rls-migration-check](https://github.com/bde-labs/rls-migration-check) | Replays SQL migrations to flag missing RLS, always-true policies, and unsafe grants |
 | [sql-log-scan](https://github.com/bde-labs/sql-log-scan) | Offline triage scanner for SQL query logs flagging suspicious statement patterns |
@@ -123,6 +126,7 @@ independent code review.
 | [figure-evidence-check](https://github.com/bde-labs/figure-evidence-check) | Checks extracted numeric figure answers against supplied source page text |
 | [film-code-check](https://github.com/bde-labs/film-code-check) | Validates Sportscode-style film-tag XML files offline |
 | [geoid-check](https://github.com/bde-labs/geoid-check) | Checks Census place codes in a CSV for shape errors and county-list membership |
+| [gpmf-klv-check](https://github.com/bde-labs/gpmf-klv-check) | Validates synthetic GoPro GPMF KLV telemetry payloads, TYPE layouts, SCAL scaling, and TSMP sample rates offline |
 | [hpxml-leakage-check](https://github.com/bde-labs/hpxml-leakage-check) | Checks an HPXML file for air-leakage and duct-leakage values used by home-energy models |
 | [listing-inventory-check](https://github.com/bde-labs/listing-inventory-check) | Checks synthetic housing inventory CSV files for counts, fractions, and quality flags |
 | [report-check](https://github.com/bde-labs/report-check) | Verifies structured claims in a work report against supplied evidence files |
