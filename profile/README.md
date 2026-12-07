@@ -268,6 +268,7 @@ independent code review.
 | [ptc-reconcile-check](https://github.com/bde-labs/ptc-reconcile-check) | Offline checker for synthetic Form 8962 Premium Tax Credit worksheets (2025-2026) and Table 2 verification. |
 | [punycode-check](https://github.com/bde-labs/punycode-check) | Strict offline RFC 3492 Punycode codec and RFC 5890/5891 A-label, U-label and domain-name checker. |
 | [qof-test-check](https://github.com/bde-labs/qof-test-check) | Offline arithmetic checker for synthetic Form 8996 Qualified Opportunity Fund 90% asset test, penalty, and improvement schedules. |
+| [request-fee-check](https://github.com/bde-labs/request-fee-check) | Replay made-up EIP-7002 and EIP-7251 request-contract blocks offline: recompute fees, reverts, queue state and drain time. |
 | [retro-plays-check](https://github.com/bde-labs/retro-plays-check) | Offline checker for synthetic Retrosheet-format play-by-play CSV rows and optional gameinfo reconciliation. |
 | [safetensors-header-check](https://github.com/bde-labs/safetensors-header-check) | Check the header of a .safetensors file for holes, overlaps, size and dtype faults without loading tensor data. |
 | [sarif-upload-check](https://github.com/bde-labs/sarif-upload-check) | Offline checker for selected SARIF properties in GitHub code scanning uploads. |
