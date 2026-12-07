@@ -148,6 +148,7 @@ independent code review.
 | Repository | What it checks |
 | --- | --- |
 | [45l-credit-check](https://github.com/bde-labs/45l-credit-check) | Offline checker for synthetic IRC section 45L credit worksheets and ENERGY STAR program versions. |
+| [accept-neg-check](https://github.com/bde-labs/accept-neg-check) | Offline checker that shows which HTTP Accept range sets each offer's weight, and where other readers disagree. |
 | [ach-file-check](https://github.com/bde-labs/ach-file-check) | Offline checker for synthetic US ACH payment files in the NACHA fixed-width layout. |
 | [acp-trace-check](https://github.com/bde-labs/acp-trace-check) | Offline checker for saved Agent Client Protocol v1 JSON-line recordings. |
 | [actions-policy-check](https://github.com/bde-labs/actions-policy-check) | Predict which GitHub Actions references a saved allow, block, and pin policy would block. |
