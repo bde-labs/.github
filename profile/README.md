@@ -25,6 +25,7 @@ independent code review.
 | Repository | What it checks |
 | --- | --- |
 | [agent-file-scan](https://github.com/bde-labs/agent-file-scan) | Pre-open static scan for hidden instructions in files coding agents read |
+| [claude-mcp-policy-check](https://github.com/bde-labs/claude-mcp-policy-check) | Lints Claude Code MCP config scopes, environment expansion, and managed MCP policy offline |
 | [context-claim-check](https://github.com/bde-labs/context-claim-check) | Verifies file-path claims inside `AGENTS.md` and `CLAUDE.md` exist on disk |
 | [gguf-header-check](https://github.com/bde-labs/gguf-header-check) | Inspects and validates GGUF model file headers offline |
 | [local-mcp-http-scan](https://github.com/bde-labs/local-mcp-http-scan) | Static pre-install scan of local MCP HTTP server code for risky bindings and transports |
