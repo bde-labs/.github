@@ -58,6 +58,8 @@ independent code review.
 | [startup-hook-check](https://github.com/bde-labs/startup-hook-check) | Reports Python startup hooks (`.pth`, `sitecustomize`, etc.) and unclassifiable lines |
 | [test-tamper-check](https://github.com/bde-labs/test-tamper-check) | Flags test-weakening edits (skipped tests, loosened assertions) in `pytest`/`unittest` diffs |
 | [webhook-verify-scan](https://github.com/bde-labs/webhook-verify-scan) | Static scan for four common HMAC webhook signature verification bugs |
+| [copilot-review-outcome-check](https://github.com/bde-labs/copilot-review-outcome-check) | Checks one saved repository Copilot code-review outcome offline |
+| [dsse-envelope-check](https://github.com/bde-labs/dsse-envelope-check) | Validates DSSE v1.0.2 envelopes, computes canonical PAE, and verifies ECDSA P-256 signatures offline |
 
 ### Databases, Data & Smart Contracts
 
