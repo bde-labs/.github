@@ -31,6 +31,7 @@ independent code review.
 | [local-mcp-http-scan](https://github.com/bde-labs/local-mcp-http-scan) | Static pre-install scan of local MCP HTTP server code for risky bindings and transports |
 | [mcp-auth-metadata-check](https://github.com/bde-labs/mcp-auth-metadata-check) | Checks saved OAuth / MCP discovery JSON documents for identity misconfigurations |
 | [model-repo-scan](https://github.com/bde-labs/model-repo-scan) | Scans downloaded model folders and archives for code-execution and path-write hooks |
+| [retry-wait-check](https://github.com/bde-labs/retry-wait-check) | Tell an agent whether one saved HTTP response says to wait, stop, or back off. |
 | [run-band-check](https://github.com/bde-labs/run-band-check) | Evaluates saved agent-task run logs against expected pass-rate bands |
 | [skill-install-scan](https://github.com/bde-labs/skill-install-scan) | Static scan of `SKILL.md` and installer scripts for risky command patterns |
 | [tool-manifest-drift-check](https://github.com/bde-labs/tool-manifest-drift-check) | Diffs pinned vs. current MCP `tools/list` JSON manifests for unexpected drift |
@@ -51,6 +52,7 @@ independent code review.
 | [finding-closure-check](https://github.com/bde-labs/finding-closure-check) | Compares before and after SARIF logs so a quiet report cannot close a finding by itself |
 | [git-objectformat-check](https://github.com/bde-labs/git-objectformat-check) | Checks saved Git fixtures for SHA-1 versus SHA-256 object-id length and format agreement |
 | [ixdtf-timestamp-check](https://github.com/bde-labs/ixdtf-timestamp-check) | Validates RFC 9557 IXDTF and RFC 3339 timestamps, critical tags, and zoneinfo offsets offline |
+| [plugin-archive-sign-check](https://github.com/bde-labs/plugin-archive-sign-check) | Offline verifier for signed plugin archive fixtures: SHA-256 digest and RSA PKCS#1 v1.5 signature against bundled signing keys. |
 | [worktree-strand-check](https://github.com/bde-labs/worktree-strand-check) | Lists local git worktrees and flags stranded commits, orphan detached HEADs, and dirty trees |
 | [hook-history-check](https://github.com/bde-labs/hook-history-check) | Inspects `git log -p` history or diffs for suspicious hook and config changes |
 | [image-label-scan](https://github.com/bde-labs/image-label-scan) | Checks saved container image metadata JSON for host-steering label keys |
@@ -85,7 +87,9 @@ independent code review.
 | [json-patch-check](https://github.com/bde-labs/json-patch-check) | Validates and atomically simulates JSON Pointer, JSON Patch, and JSON Merge Patch documents offline |
 | [log-index-check](https://github.com/bde-labs/log-index-check) | Checks a saved Ethereum block JSON dump for log index order and bloom consistency |
 | [namespace-slot-check](https://github.com/bde-labs/namespace-slot-check) | Checks synthetic upgradeable-contract storage namespace constants offline |
+| [op-fee-check](https://github.com/bde-labs/op-fee-check) | Check OP Stack receipt fee arithmetic against synthetic block data. |
 | [pg-hba-scan](https://github.com/bde-labs/pg-hba-scan) | Static checker for PostgreSQL `pg_hba.conf` (`trust`, weak auth, open CIDR, shadowed rules) |
+| [raydium-tick-array-check](https://github.com/bde-labs/raydium-tick-array-check) | Offline checker for Raydium-style CLMM pool snapshots: tick bounds, price bounds and tick-array start and coverage rules. |
 | [rls-migration-check](https://github.com/bde-labs/rls-migration-check) | Replays SQL migrations to flag missing RLS, always-true policies, and unsafe grants |
 | [sql-log-scan](https://github.com/bde-labs/sql-log-scan) | Offline triage scanner for SQL query logs flagging suspicious statement patterns |
 | [typed-data-check](https://github.com/bde-labs/typed-data-check) | Validates EIP-712 typed-data payloads (domain, chain ID, deadlines, addresses) offline |
@@ -114,6 +118,10 @@ independent code review.
 | [ofx-statement-check](https://github.com/bde-labs/ofx-statement-check) | Offline structural and balance checker for OFX 2.x XML bank and credit-card statements |
 | [order-filter-check](https://github.com/bde-labs/order-filter-check) | Checks planned paper orders against a saved exchange rule snapshot |
 | [pain001-check](https://github.com/bde-labs/pain001-check) | Offline validator for ISO 20022 `pain.001` payment initiation XML files |
+| [pfdr-response-rate-check](https://github.com/bde-labs/pfdr-response-rate-check) | Offline calculator for monthly data-access API response rates under 12 CFR 1033.311(c), with scheduled-downtime notice checks. |
+| [qm-points-check](https://github.com/bde-labs/qm-points-check) | Offline calculator for the 12 CFR 1026.43(e)(3) qualified-mortgage points-and-fees cap with cited, to-the-cent results. |
+| [qm-spread-check](https://github.com/bde-labs/qm-spread-check) | Offline tester for the 12 CFR 1026.43(e)(2)(vi) General QM price test: APR-APOR spread, tier limits and safe harbor. |
+| [rap-payment-check](https://github.com/bde-labs/rap-payment-check) | Offline recompute of federal student loan RAP monthly payments that flags each made-up statement line that does not match. |
 
 ### Documents, Citations & Media
 
