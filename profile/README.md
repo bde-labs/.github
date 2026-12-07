@@ -161,11 +161,13 @@ independent code review.
 | [c2pa-state-check](https://github.com/bde-labs/c2pa-state-check) | Derive C2PA Valid or Trusted state from saved validation status codes. |
 | [c30-release-check](https://github.com/bde-labs/c30-release-check) | Offline checker for U.S. Census C30 construction spending release workbooks, text, and time series. |
 | [cache-trace-check](https://github.com/bde-labs/cache-trace-check) | Offline recheck of synthetic multi-hop HTTP cache traces and stated decisions. |
+| [caip-id-check](https://github.com/bde-labs/caip-id-check) | Validate CAIP identifiers and manifests offline. |
 | [cam-recon-check](https://github.com/bde-labs/cam-recon-check) | Offline recheck of a synthetic commercial lease CAM reconciliation. |
 | [caption-pair-check](https://github.com/bde-labs/caption-pair-check) | Compare one SRT file and one WebVTT file for the same captions, times, and words. |
 | [card-repayment-check](https://github.com/bde-labs/card-repayment-check) | Offline checker for synthetic credit card statement repayment disclosures and excess payment allocations. |
 | [card-yaml-check](https://github.com/bde-labs/card-yaml-check) | Offline validator for synthetic Hugging Face model and dataset card YAML front matter and eval files. |
 | [cashout-ltv-check](https://github.com/bde-labs/cashout-ltv-check) | Recheck synthetic conventional cash-out LTV, CLTV, HCLTV, and seasoning clocks. |
+| [cbor-det-check](https://github.com/bde-labs/cbor-det-check) | Offline RFC 8949 CBOR checker: well-formedness, deterministic encoding, NaN-key erratum, and a canonical rewriter. |
 | [cctp-message-check](https://github.com/bde-labs/cctp-message-check) | Offline checker for synthetic CCTP V2 emitted and attested message pairs and receive contexts. |
 | [claude-settings-check](https://github.com/bde-labs/claude-settings-check) | Lint a Claude Code settings.json for permission rules and hook matchers that never match. |
 | [clob-order-check](https://github.com/bde-labs/clob-order-check) | Recheck a synthetic prediction-market order, book, and response offline. |
@@ -174,15 +176,19 @@ independent code review.
 | [codeowners-check](https://github.com/bde-labs/codeowners-check) | Offline linter, owner resolver, and diff checker for GitHub and GitLab CODEOWNERS files. |
 | [coinsurance-check](https://github.com/bde-labs/coinsurance-check) | Check made-up commercial property claim worksheets for coinsurance, deductible order, and agreed-value arithmetic. |
 | [condo-project-check](https://github.com/bde-labs/condo-project-check) | Recompute made-up condo project eligibility tests and flag a questionnaire that states the wrong result. |
+| [content-disp-check](https://github.com/bde-labs/content-disp-check) | Offline RFC 6266 and RFC 8187 checker for a saved Content-Disposition header: which filename wins and what risks it carries. |
 | [conversion-gain-check](https://github.com/bde-labs/conversion-gain-check) | Recheck the arithmetic and replacement deadline on a made-up involuntary-conversion worksheet. |
+| [cookie-check](https://github.com/bde-labs/cookie-check) | Offline RFC 6265 checker that shows how a saved Set-Cookie line and its cookie dates must be read. |
 | [cot-legacy-check](https://github.com/bde-labs/cot-legacy-check) | Offline checker for CFTC Legacy Futures Only Commitments of Traders (COT) row identities, weekly changes, and release dates. |
 | [csv-formula-scan](https://github.com/bde-labs/csv-formula-scan) | Report CSV cells that a spreadsheet may treat as a formula, without editing the file. |
 | [cvss-score-check](https://github.com/bde-labs/cvss-score-check) | Offline CVSS v3.1 vector parser and Base/Temporal score and severity band verifier. |
 | [da-row-check](https://github.com/bde-labs/da-row-check) | Check made-up digital-asset sale rows against the written IRS 2026 Form 1099-DA box rules. |
+| [device-grant-check](https://github.com/bde-labs/device-grant-check) | Offline checker for saved OAuth 2.0 device-flow transcripts: RFC 8628 fields, user-code entropy and polling. |
 | [dst-xmp-check](https://github.com/bde-labs/dst-xmp-check) | Check synthetic XMP files for IPTC Digital Source Type and 2025.1 AI field shape. |
 | [dti-rule-check](https://github.com/bde-labs/dti-rule-check) | Recheck made-up borrower files for front-end and back-end ratios under one declared agency. |
 | [ears-csv-check](https://github.com/bde-labs/ears-csv-check) | Check Texas EARS-style appraisal roll CSV files for quotes, lengths, and record shape. |
 | [ec-fields-check](https://github.com/bde-labs/ec-fields-check) | Offline field, opening, diagram, and elevation consistency checker for FEMA Elevation Certificate JSON records. |
+| [energy-bench-check](https://github.com/bde-labs/energy-bench-check) | Check saved Chicago energy benchmarking data for structural and arithmetic errors. |
 | [env-file-compat-check](https://github.com/bde-labs/env-file-compat-check) | Compare how Docker, Compose, Node, python-dotenv, and POSIX sh read one .env file. |
 | [envelope-ua-check](https://github.com/bde-labs/envelope-ua-check) | Recheck made-up house takeoffs against a declared energy-code envelope table. |
 | [erc6909-replay-check](https://github.com/bde-labs/erc6909-replay-check) | Offline ERC-6909 eth_getLogs replayer and balance, allowance, operator, and supply invariant checker. |
@@ -196,9 +202,11 @@ independent code review.
 | [fha-mip-check](https://github.com/bde-labs/fha-mip-check) | Check made-up FHA loans against the published upfront and annual MIP chart. |
 | [fit-container-check](https://github.com/bde-labs/fit-container-check) | Check the header, CRCs, records, and file chain of a Garmin FIT file. |
 | [flex-mod-check](https://github.com/bde-labs/flex-mod-check) | Check a made-up worksheet against the five-step Flex Modification waterfall. |
+| [force-placed-check](https://github.com/bde-labs/force-placed-check) | Offline date-rule checker for synthetic force-placed hazard insurance notices, renewals, and refunds under 12 CFR 1024.37. |
 | [form-1098-check](https://github.com/bde-labs/form-1098-check) | Check made-up Form 1098 mortgage-interest records against the stated IRS box rules. |
 | [form-8606-check](https://github.com/bde-labs/form-8606-check) | Check synthetic Form 8606 Part I and Part II worksheet arithmetic. |
 | [gift-exclusion-check](https://github.com/bde-labs/gift-exclusion-check) | Check a made-up family gift ledger against annual-exclusion and split-gift rules. |
+| [go-test-json-check](https://github.com/bde-labs/go-test-json-check) | Check one saved Go test JSON stream for test2json event rules. |
 | [gosum-check](https://github.com/bde-labs/gosum-check) | Offline checker for Go go.sum checksum formatting, module/go.mod pairing, conflicting hashes, and h1 dirhash computation. |
 | [hecm-proceeds-check](https://github.com/bde-labs/hecm-proceeds-check) | Recheck made-up FHA HECM quotes for claim amount, principal limit, and upfront costs. |
 | [hl-order-wire-check](https://github.com/bde-labs/hl-order-wire-check) | Offline checker for unsigned exchange order wire envelopes, price and size grids, flags, and nonce windows. |
