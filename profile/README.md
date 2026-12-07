@@ -265,11 +265,17 @@ independent code review.
 | [punycode-check](https://github.com/bde-labs/punycode-check) | Strict offline RFC 3492 Punycode codec and RFC 5890/5891 A-label, U-label and domain-name checker. |
 | [qof-test-check](https://github.com/bde-labs/qof-test-check) | Offline arithmetic checker for synthetic Form 8996 Qualified Opportunity Fund 90% asset test, penalty, and improvement schedules. |
 | [retro-plays-check](https://github.com/bde-labs/retro-plays-check) | Offline checker for synthetic Retrosheet-format play-by-play CSV rows and optional gameinfo reconciliation. |
+| [safetensors-header-check](https://github.com/bde-labs/safetensors-header-check) | Check the header of a .safetensors file for holes, overlaps, size and dtype faults without loading tensor data. |
 | [sarif-upload-check](https://github.com/bde-labs/sarif-upload-check) | Offline checker for selected SARIF properties in GitHub code scanning uploads. |
+| [savers-match-check](https://github.com/bde-labs/savers-match-check) | Check Saver's Match arithmetic for synthetic households: eligibility, MAGI percentage, contributions and the match amount. |
 | [sbe-layout-check](https://github.com/bde-labs/sbe-layout-check) | Offline schema validator, layout checker, and hex message decoder for synthetic FIX SBE 1.0 fixtures. |
+| [scene-csv-check](https://github.com/bde-labs/scene-csv-check) | Check a PySceneDetect list-scenes CSV for gaps, overlaps, off-by-one frames and time or timecode mismatches. |
 | [scte35-event-check](https://github.com/bde-labs/scte35-event-check) | Offline checker for synthetic SCTE 35 Part 1 and Part 2 cue messages, CRC framing, and event counters. |
 | [security-id-check](https://github.com/bde-labs/security-id-check) | Offline validator for synthetic ISIN, CUSIP, FIGI, and SEDOL security identifier records in CSV or JSON. |
 | [spdx-doc-check](https://github.com/bde-labs/spdx-doc-check) | Offline checker for synthetic SPDX 2.3.1 JSON SBOM files with optional CISA 2026 field presence reporting. |
+| [sse-stream-check](https://github.com/bde-labs/sse-stream-check) | Replay saved Server-Sent Events streams by the WHATWG rules and name the parsing shortcut behind a wrong event count. |
+| [tap-report-check](https://github.com/bde-labs/tap-report-check) | Check one saved TAP 14 text report for version, plan, test point, and bailout rules. |
+| [tape-condition-check](https://github.com/bde-labs/tape-condition-check) | Rebuild consolidated high, low, last and volume from trade sale conditions (CTA and UTP tables) and flag a stated bar that disagrees. |
 | [trec-days-check](https://github.com/bde-labs/trec-days-check) | Offline deadline calculator and verifier for synthetic Texas TREC form 20-19 paragraph 5 contract dates. |
 | [uuid-check](https://github.com/bde-labs/uuid-check) | Offline RFC 9562 UUID parser and list checker: versions, timestamps, name-based rebuilds and errata-corrected vectors. |
 | [va-loan-math-check](https://github.com/bde-labs/va-loan-math-check) | Offline recheck of VA home-loan math on JSON loan files: funding fee, guaranty and entitlement, down payment and residual income. |
