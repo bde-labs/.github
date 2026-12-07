@@ -228,6 +228,7 @@ independent code review.
 | [home-sale-exclusion-check](https://github.com/bde-labs/home-sale-exclusion-check) | Check made-up section 121 home-sale worksheets for ownership, use, and exclusion arithmetic. |
 | [hpi-master-check](https://github.com/bde-labs/hpi-master-check) | Check a saved FHFA House Price Index master CSV for row shape, base period, and series gaps. |
 | [hpml-escrow-check](https://github.com/bde-labs/hpml-escrow-check) | Check whether a made-up mortgage is a higher-priced mortgage loan and which escrow rules apply. |
+| [http-digest-check](https://github.com/bde-labs/http-digest-check) | Offline checker for RFC 9530 Content-Digest and Repr-Digest fields in one saved HTTP message. |
 | [http-frame-check](https://github.com/bde-labs/http-frame-check) | Offline RFC 9112 checker that finds where a saved HTTP/1.1 message ends and lists request-smuggling signals. |
 | [hud-income-limit-check](https://github.com/bde-labs/hud-income-limit-check) | Check a HUD Section 8 income-limit workbook for size math, order, and year-over-year caps. |
 | [hvs-table-check](https://github.com/bde-labs/hvs-table-check) | Check a Census Housing Vacancy Survey Table 8 workbook for inventory sums and published rates. |
@@ -238,6 +239,7 @@ independent code review.
 | [instruction-chain-check](https://github.com/bde-labs/instruction-chain-check) | List the Codex and Copilot instruction files that apply to one path in a described tree. |
 | [intent-order-check](https://github.com/bde-labs/intent-order-check) | Offline checker for synthetic ERC-7683 intent orders, ERC-7930 address envelopes, framed ABI values, and dependency plans. |
 | [intraday-margin-check](https://github.com/bde-labs/intraday-margin-check) | Recheck one account-day of margin arithmetic against the FINRA Rule 4210 minimums. |
+| [jcs-canon-check](https://github.com/bde-labs/jcs-canon-check) | Offline RFC 8785 JSON canonicalizer: exact signing bytes, SHA-256, and I-JSON input checks. |
 | [jv-waterfall-check](https://github.com/bde-labs/jv-waterfall-check) | Recheck a joint-venture distribution waterfall tier by tier, to the cent. |
 | [lease-schedule-check](https://github.com/bde-labs/lease-schedule-check) | Recheck a lessee lease schedule against ASC 842 classification and payment math. |
 | [lending-risk-check](https://github.com/bde-labs/lending-risk-check) | Recheck made-up Aave-style and Comet-style lending risk numbers from local JSON. |
