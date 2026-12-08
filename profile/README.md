@@ -280,6 +280,7 @@ independent code review.
 | [se-tax-check](https://github.com/bde-labs/se-tax-check) | Recompute 2026 Schedule SE self-employment tax line by line and flag each stated line that disagrees, with the likely wrong step. |
 | [security-id-check](https://github.com/bde-labs/security-id-check) | Offline validator for synthetic ISIN, CUSIP, FIGI, and SEDOL security identifier records in CSV or JSON. |
 | [spdx-doc-check](https://github.com/bde-labs/spdx-doc-check) | Offline checker for synthetic SPDX 2.3.1 JSON SBOM files with optional CISA 2026 field presence reporting. |
+| [ss-taxable-check](https://github.com/bde-labs/ss-taxable-check) | Recompute IRS Publication 915 Worksheet 1 taxable Social Security benefits with exact fractions and name the wrong line. |
 | [sse-stream-check](https://github.com/bde-labs/sse-stream-check) | Replay saved Server-Sent Events streams by the WHATWG rules and name the parsing shortcut behind a wrong event count. |
 | [tap-report-check](https://github.com/bde-labs/tap-report-check) | Check one saved TAP 14 text report for version, plan, test point, and bailout rules. |
 | [tape-condition-check](https://github.com/bde-labs/tape-condition-check) | Rebuild consolidated high, low, last and volume from trade sale conditions (CTA and UTP tables) and flag a stated bar that disagrees. |
