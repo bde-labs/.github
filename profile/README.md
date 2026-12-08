@@ -270,12 +270,14 @@ independent code review.
 | [qof-test-check](https://github.com/bde-labs/qof-test-check) | Offline arithmetic checker for synthetic Form 8996 Qualified Opportunity Fund 90% asset test, penalty, and improvement schedules. |
 | [request-fee-check](https://github.com/bde-labs/request-fee-check) | Replay made-up EIP-7002 and EIP-7251 request-contract blocks offline: recompute fees, reverts, queue state and drain time. |
 | [retro-plays-check](https://github.com/bde-labs/retro-plays-check) | Offline checker for synthetic Retrosheet-format play-by-play CSV rows and optional gameinfo reconciliation. |
+| [safe-batch-check](https://github.com/bde-labs/safe-batch-check) | Check saved Safe Transaction Builder batch JSON files for checksum, address, calldata and selector faults before signing. |
 | [safetensors-header-check](https://github.com/bde-labs/safetensors-header-check) | Check the header of a .safetensors file for holes, overlaps, size and dtype faults without loading tensor data. |
 | [sarif-upload-check](https://github.com/bde-labs/sarif-upload-check) | Offline checker for selected SARIF properties in GitHub code scanning uploads. |
 | [savers-match-check](https://github.com/bde-labs/savers-match-check) | Check Saver's Match arithmetic for synthetic households: eligibility, MAGI percentage, contributions and the match amount. |
 | [sbe-layout-check](https://github.com/bde-labs/sbe-layout-check) | Offline schema validator, layout checker, and hex message decoder for synthetic FIX SBE 1.0 fixtures. |
 | [scene-csv-check](https://github.com/bde-labs/scene-csv-check) | Check a PySceneDetect list-scenes CSV for gaps, overlaps, off-by-one frames and time or timecode mismatches. |
 | [scte35-event-check](https://github.com/bde-labs/scte35-event-check) | Offline checker for synthetic SCTE 35 Part 1 and Part 2 cue messages, CRC framing, and event counters. |
+| [se-tax-check](https://github.com/bde-labs/se-tax-check) | Recompute 2026 Schedule SE self-employment tax line by line and flag each stated line that disagrees, with the likely wrong step. |
 | [security-id-check](https://github.com/bde-labs/security-id-check) | Offline validator for synthetic ISIN, CUSIP, FIGI, and SEDOL security identifier records in CSV or JSON. |
 | [spdx-doc-check](https://github.com/bde-labs/spdx-doc-check) | Offline checker for synthetic SPDX 2.3.1 JSON SBOM files with optional CISA 2026 field presence reporting. |
 | [sse-stream-check](https://github.com/bde-labs/sse-stream-check) | Replay saved Server-Sent Events streams by the WHATWG rules and name the parsing shortcut behind a wrong event count. |
