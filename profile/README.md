@@ -282,6 +282,7 @@ independent code review.
 | [spdx-doc-check](https://github.com/bde-labs/spdx-doc-check) | Offline checker for synthetic SPDX 2.3.1 JSON SBOM files with optional CISA 2026 field presence reporting. |
 | [ss-taxable-check](https://github.com/bde-labs/ss-taxable-check) | Recompute IRS Publication 915 Worksheet 1 taxable Social Security benefits with exact fractions and name the wrong line. |
 | [sse-stream-check](https://github.com/bde-labs/sse-stream-check) | Replay saved Server-Sent Events streams by the WHATWG rules and name the parsing shortcut behind a wrong event count. |
+| [svcb-rr-check](https://github.com/bde-labs/svcb-rr-check) | Check a saved SVCB or HTTPS file for alias mode, duplicate keys, and parameter consistency. |
 | [tap-report-check](https://github.com/bde-labs/tap-report-check) | Check one saved TAP 14 text report for version, plan, test point, and bailout rules. |
 | [tape-condition-check](https://github.com/bde-labs/tape-condition-check) | Rebuild consolidated high, low, last and volume from trade sale conditions (CTA and UTP tables) and flag a stated bar that disagrees. |
 | [tlsa-rr-check](https://github.com/bde-labs/tlsa-rr-check) | Check one saved TLSA line for usage, selector, matching type, and hash length. |
@@ -293,6 +294,7 @@ independent code review.
 | [verify-scope-check](https://github.com/bde-labs/verify-scope-check) | Offline checker that labels an agent's 'it works' claims as backed, proxy-only or unbacked from a JSON Lines event timeline. |
 | [vex-statement-check](https://github.com/bde-labs/vex-statement-check) | Offline completeness and consistency checker for OpenVEX 0.2.0 and CSAF 2.0/2.1 VEX documents. |
 | [voucher-rent-check](https://github.com/bde-labs/voucher-rent-check) | Offline verifier for synthetic HUD Housing Choice Voucher income, TTP, HAP, and 40% cap calculations. |
+| [zonemd-rr-check](https://github.com/bde-labs/zonemd-rr-check) | Reports whether one saved DNS ZONEMD line has a legal serial, scheme, hash algorithm, and digest length. |
 
 ## Get involved
 
