@@ -201,6 +201,7 @@ independent code review.
 | [cvss-score-check](https://github.com/bde-labs/cvss-score-check) | Offline CVSS v3.1 vector parser and Base/Temporal score and severity band verifier. |
 | [da-row-check](https://github.com/bde-labs/da-row-check) | Check made-up digital-asset sale rows against the written IRS 2026 Form 1099-DA box rules. |
 | [device-grant-check](https://github.com/bde-labs/device-grant-check) | Offline checker for saved OAuth 2.0 device-flow transcripts: RFC 8628 fields, user-code entropy and polling. |
+| [ds-rr-check](https://github.com/bde-labs/ds-rr-check) | Check one saved DS line for key tag, algorithm, digest type, and hex length. |
 | [dst-xmp-check](https://github.com/bde-labs/dst-xmp-check) | Check synthetic XMP files for IPTC Digital Source Type and 2025.1 AI field shape. |
 | [dti-rule-check](https://github.com/bde-labs/dti-rule-check) | Recheck made-up borrower files for front-end and back-end ratios under one declared agency. |
 | [ears-csv-check](https://github.com/bde-labs/ears-csv-check) | Check Texas EARS-style appraisal roll CSV files for quotes, lengths, and record shape. |
@@ -226,6 +227,7 @@ independent code review.
 | [gift-exclusion-check](https://github.com/bde-labs/gift-exclusion-check) | Check a made-up family gift ledger against annual-exclusion and split-gift rules. |
 | [go-test-json-check](https://github.com/bde-labs/go-test-json-check) | Check one saved Go test JSON stream for test2json event rules. |
 | [gosum-check](https://github.com/bde-labs/gosum-check) | Offline checker for Go go.sum checksum formatting, module/go.mod pairing, conflicting hashes, and h1 dirhash computation. |
+| [gpos-rr-check](https://github.com/bde-labs/gpos-rr-check) | Check one saved GPOS line for three decimal strings and two published ranges. |
 | [hecm-proceeds-check](https://github.com/bde-labs/hecm-proceeds-check) | Recheck made-up FHA HECM quotes for claim amount, principal limit, and upfront costs. |
 | [hl-order-wire-check](https://github.com/bde-labs/hl-order-wire-check) | Offline checker for unsigned exchange order wire envelopes, price and size grids, flags, and nonce windows. |
 | [hls-playlist-check](https://github.com/bde-labs/hls-playlist-check) | Check one HLS playlist for RFC 8216 structure rules and for local-file URIs. |
