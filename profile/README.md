@@ -284,6 +284,7 @@ independent code review.
 | [sse-stream-check](https://github.com/bde-labs/sse-stream-check) | Replay saved Server-Sent Events streams by the WHATWG rules and name the parsing shortcut behind a wrong event count. |
 | [tap-report-check](https://github.com/bde-labs/tap-report-check) | Check one saved TAP 14 text report for version, plan, test point, and bailout rules. |
 | [tape-condition-check](https://github.com/bde-labs/tape-condition-check) | Rebuild consolidated high, low, last and volume from trade sale conditions (CTA and UTP tables) and flag a stated bar that disagrees. |
+| [tlsa-rr-check](https://github.com/bde-labs/tlsa-rr-check) | Check one saved TLSA line for usage, selector, matching type, and hash length. |
 | [trec-days-check](https://github.com/bde-labs/trec-days-check) | Offline deadline calculator and verifier for synthetic Texas TREC form 20-19 paragraph 5 contract dates. |
 | [uuid-check](https://github.com/bde-labs/uuid-check) | Offline RFC 9562 UUID parser and list checker: versions, timestamps, name-based rebuilds and errata-corrected vectors. |
 | [va-loan-math-check](https://github.com/bde-labs/va-loan-math-check) | Offline recheck of VA home-loan math on JSON loan files: funding fee, guaranty and entitlement, down payment and residual income. |
