@@ -148,6 +148,7 @@ independent code review.
 | Repository | What it checks |
 | --- | --- |
 | [45l-credit-check](https://github.com/bde-labs/45l-credit-check) | Offline checker for synthetic IRC section 45L credit worksheets and ENERGY STAR program versions. |
+| [a6-rr-check](https://github.com/bde-labs/a6-rr-check) | Check one saved A6 line for a prefix length, an IPv6 address, and a prefix name. |
 | [accept-neg-check](https://github.com/bde-labs/accept-neg-check) | Offline checker that shows which HTTP Accept range sets each offer's weight, and where other readers disagree. |
 | [ach-file-check](https://github.com/bde-labs/ach-file-check) | Offline checker for synthetic US ACH payment files in the NACHA fixed-width layout. |
 | [acp-trace-check](https://github.com/bde-labs/acp-trace-check) | Offline checker for saved Agent Client Protocol v1 JSON-line recordings. |
@@ -201,6 +202,7 @@ independent code review.
 | [cvss-score-check](https://github.com/bde-labs/cvss-score-check) | Offline CVSS v3.1 vector parser and Base/Temporal score and severity band verifier. |
 | [da-row-check](https://github.com/bde-labs/da-row-check) | Check made-up digital-asset sale rows against the written IRS 2026 Form 1099-DA box rules. |
 | [device-grant-check](https://github.com/bde-labs/device-grant-check) | Offline checker for saved OAuth 2.0 device-flow transcripts: RFC 8628 fields, user-code entropy and polling. |
+| [dname-rr-check](https://github.com/bde-labs/dname-rr-check) | Check one saved DNAME line for a single absolute domain name. |
 | [ds-rr-check](https://github.com/bde-labs/ds-rr-check) | Check one saved DS line for key tag, algorithm, digest type, and hex length. |
 | [dst-xmp-check](https://github.com/bde-labs/dst-xmp-check) | Check synthetic XMP files for IPTC Digital Source Type and 2025.1 AI field shape. |
 | [dti-rule-check](https://github.com/bde-labs/dti-rule-check) | Recheck made-up borrower files for front-end and back-end ratios under one declared agency. |
