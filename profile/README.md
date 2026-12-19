@@ -226,11 +226,15 @@ independent code review.
 | [force-placed-check](https://github.com/bde-labs/force-placed-check) | Offline date-rule checker for synthetic force-placed hazard insurance notices, renewals, and refunds under 12 CFR 1024.37. |
 | [form-1098-check](https://github.com/bde-labs/form-1098-check) | Check made-up Form 1098 mortgage-interest records against the stated IRS box rules. |
 | [form-8606-check](https://github.com/bde-labs/form-8606-check) | Check synthetic Form 8606 Part I and Part II worksheet arithmetic. |
+| [ghsa-id-check](https://github.com/bde-labs/ghsa-id-check) | Check one saved GHSA identifier against the published advisory pattern. |
 | [gift-exclusion-check](https://github.com/bde-labs/gift-exclusion-check) | Check a made-up family gift ledger against annual-exclusion and split-gift rules. |
 | [go-test-json-check](https://github.com/bde-labs/go-test-json-check) | Check one saved Go test JSON stream for test2json event rules. |
 | [gosum-check](https://github.com/bde-labs/gosum-check) | Offline checker for Go go.sum checksum formatting, module/go.mod pairing, conflicting hashes, and h1 dirhash computation. |
 | [gpos-rr-check](https://github.com/bde-labs/gpos-rr-check) | Check one saved GPOS line for three decimal strings and two published ranges. |
+| [gs1-check-digit](https://github.com/bde-labs/gs1-check-digit) | Check one saved GTIN, GSIN, or SSCC digit string with the GS1 check digit. |
 | [hecm-proceeds-check](https://github.com/bde-labs/hecm-proceeds-check) | Recheck made-up FHA HECM quotes for claim amount, principal limit, and upfront costs. |
+| [hedera-addr-check](https://github.com/bde-labs/hedera-addr-check) | Check one saved Hedera address and ledger id offline. |
+| [hin-check](https://github.com/bde-labs/hin-check) | Check one saved 12-character hull identification number offline. |
 | [hl-order-wire-check](https://github.com/bde-labs/hl-order-wire-check) | Offline checker for unsigned exchange order wire envelopes, price and size grids, flags, and nonce windows. |
 | [hls-playlist-check](https://github.com/bde-labs/hls-playlist-check) | Check one HLS playlist for RFC 8216 structure rules and for local-file URIs. |
 | [hmda-demographic-check](https://github.com/bde-labs/hmda-demographic-check) | Encode made-up HMDA forms and check demographic row codes against the 2026 filing guide. |
@@ -242,6 +246,7 @@ independent code review.
 | [http-frame-check](https://github.com/bde-labs/http-frame-check) | Offline RFC 9112 checker that finds where a saved HTTP/1.1 message ends and lists request-smuggling signals. |
 | [hud-income-limit-check](https://github.com/bde-labs/hud-income-limit-check) | Check a HUD Section 8 income-limit workbook for size math, order, and year-over-year caps. |
 | [hvs-table-check](https://github.com/bde-labs/hvs-table-check) | Check a Census Housing Vacancy Survey Table 8 workbook for inventory sums and published rates. |
+| [iban-check](https://github.com/bde-labs/iban-check) | Check one saved IBAN string for shape, check digits, and remainder 1. |
 | [ibond-rate-check](https://github.com/bde-labs/ibond-rate-check) | Offline checker for Series I savings bond inflation and composite rate arithmetic, holding periods, and purchase limits. |
 | [imsc-text-check](https://github.com/bde-labs/imsc-text-check) | Offline static subset checker for UTF-8 TTML subtitles targeting IMSC 1.3 Text Profile and EBU-TT-D 1.0.1. |
 | [info-return-check](https://github.com/bde-labs/info-return-check) | Offline checker for published 2026 and 2027 federal 1099-NEC, 1099-MISC, and 1099-K reporting thresholds on synthetic CSV rows. |
@@ -250,6 +255,7 @@ independent code review.
 | [intent-order-check](https://github.com/bde-labs/intent-order-check) | Offline checker for synthetic ERC-7683 intent orders, ERC-7930 address envelopes, framed ABI values, and dependency plans. |
 | [intraday-margin-check](https://github.com/bde-labs/intraday-margin-check) | Recheck one account-day of margin arithmetic against the FINRA Rule 4210 minimums. |
 | [ipseckey-rr-check](https://github.com/bde-labs/ipseckey-rr-check) | Check one saved IPSECKEY line for precedence, gateway, algorithm, and key. |
+| [issn-check](https://github.com/bde-labs/issn-check) | Check one saved ISSN with modulus-11 weights 8 through 2. |
 | [jcs-canon-check](https://github.com/bde-labs/jcs-canon-check) | Offline RFC 8785 JSON canonicalizer: exact signing bytes, SHA-256, and I-JSON input checks. |
 | [jv-waterfall-check](https://github.com/bde-labs/jv-waterfall-check) | Recheck a joint-venture distribution waterfall tier by tier, to the cent. |
 | [l32-rr-check](https://github.com/bde-labs/l32-rr-check) | Check one saved L32 line for a 16-bit preference and four decimal locator octets. |
