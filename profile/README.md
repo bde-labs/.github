@@ -219,8 +219,10 @@ independent code review.
 | [eui-rr-check](https://github.com/bde-labs/eui-rr-check) | Check one saved EUI48 or EUI64 line for six or eight hyphen-separated hex fields. |
 | [facts-asof-check](https://github.com/bde-labs/facts-asof-check) | Check one saved SEC company-facts JSON file for shape, vintage, and as-of visibility. |
 | [fcpxml-grid-check](https://github.com/bde-labs/fcpxml-grid-check) | Check Final Cut Pro XML timeline times against the sequence frame grid. |
+| [fen-check](https://github.com/bde-labs/fen-check) | Check one saved Forsyth-Edwards Notation record offline. |
 | [ff-factor-file-check](https://github.com/bde-labs/ff-factor-file-check) | Check a saved research-factor CSV for layout, keys, values, and annual identities. |
 | [fha-mip-check](https://github.com/bde-labs/fha-mip-check) | Check made-up FHA loans against the published upfront and annual MIP chart. |
+| [fi-business-id-check](https://github.com/bde-labs/fi-business-id-check) | Check one saved Finnish Business ID offline. |
 | [fit-container-check](https://github.com/bde-labs/fit-container-check) | Check the header, CRCs, records, and file chain of a Garmin FIT file. |
 | [flex-mod-check](https://github.com/bde-labs/flex-mod-check) | Check a made-up worksheet against the five-step Flex Modification waterfall. |
 | [force-placed-check](https://github.com/bde-labs/force-placed-check) | Offline date-rule checker for synthetic force-placed hazard insurance notices, renewals, and refunds under 12 CFR 1024.37. |
@@ -257,6 +259,7 @@ independent code review.
 | [ipseckey-rr-check](https://github.com/bde-labs/ipseckey-rr-check) | Check one saved IPSECKEY line for precedence, gateway, algorithm, and key. |
 | [issn-check](https://github.com/bde-labs/issn-check) | Check one saved ISSN with modulus-11 weights 8 through 2. |
 | [jcs-canon-check](https://github.com/bde-labs/jcs-canon-check) | Offline RFC 8785 JSON canonicalizer: exact signing bytes, SHA-256, and I-JSON input checks. |
+| [jp-corp-num-check](https://github.com/bde-labs/jp-corp-num-check) | Check one saved Japanese corporate number offline. |
 | [jv-waterfall-check](https://github.com/bde-labs/jv-waterfall-check) | Recheck a joint-venture distribution waterfall tier by tier, to the cent. |
 | [l32-rr-check](https://github.com/bde-labs/l32-rr-check) | Check one saved L32 line for a 16-bit preference and four decimal locator octets. |
 | [lease-schedule-check](https://github.com/bde-labs/lease-schedule-check) | Recheck a lessee lease schedule against ASC 842 classification and payment math. |
@@ -276,17 +279,22 @@ independent code review.
 | [mic-ref-check](https://github.com/bde-labs/mic-ref-check) | Offline checker for trade Market Identifier Codes (MICs) against a local ISO 10383 registry CSV. |
 | [min-check](https://github.com/bde-labs/min-check) | Offline validator for synthetic 18-digit Mortgage Identification Numbers (MINs), check digits, and Org ID membership. |
 | [mlbom-check](https://github.com/bde-labs/mlbom-check) | Checks CycloneDX machine learning bills of materials for internal consistency. |
+| [mmsi-check](https://github.com/bde-labs/mmsi-check) | Classify one saved nine-digit maritime identity by its ITU-R M.585-10 prefix. |
 | [moldudp-gap-check](https://github.com/bde-labs/moldudp-gap-check) | Offline checker for recorded MoldUDP64 packets: sequence gaps and ITCH message lengths. |
+| [mrz-check](https://github.com/bde-labs/mrz-check) | Check one saved MRZ data element by its check digit. |
+| [n-number-check](https://github.com/bde-labs/n-number-check) | Check one saved U.S. aircraft registration number offline. |
 | [naptr-rr-check](https://github.com/bde-labs/naptr-rr-check) | Check one saved NAPTR line for order, preference, flags, and replacement. |
 | [nfip-premium-check](https://github.com/bde-labs/nfip-premium-check) | Check flood insurance premium arithmetic in synthetic declarations. |
 | [nfl-pbp-check](https://github.com/bde-labs/nfl-pbp-check) | Offline consistency checker for synthetic 372-column nflverse-format play-by-play CSV files. |
 | [nid-rr-check](https://github.com/bde-labs/nid-rr-check) | Check one saved NID line for a 16-bit preference and a 64-bit node identifier. |
+| [no-org-check](https://github.com/bde-labs/no-org-check) | Check one saved Norwegian organisation number offline. |
 | [nrc-table-check](https://github.com/bde-labs/nrc-table-check) | Offline consistency checker for U.S. Census New Residential Construction (NRC) permits, starts, and completions CSV tables. |
 | [nsec3-rr-check](https://github.com/bde-labs/nsec3-rr-check) | Check a saved NSEC3 RDATA line for field and type findings. |
 | [nsec3param-rr-check](https://github.com/bde-labs/nsec3param-rr-check) | Check one saved NSEC3PARAM line for hash algorithm, flags, iterations, and salt. |
 | [nxt-rr-check](https://github.com/bde-labs/nxt-rr-check) | Check one saved NXT line for the next name and the type bitmap. |
 | [openpgpkey-rr-check](https://github.com/bde-labs/openpgpkey-rr-check) | Check one saved OPENPGPKEY line for a single base64 key and its padding. |
 | [oracle-config-check](https://github.com/bde-labs/oracle-config-check) | Offline checker for oracle configuration files and common wiring errors. |
+| [orcid-check](https://github.com/bde-labs/orcid-check) | Check one saved ORCID https URI against the published checksum loop. |
 | [osv-record-check](https://github.com/bde-labs/osv-record-check) | Check one saved OSV JSON record for schema 1.9.3 field rules. |
 | [psbt2-field-check](https://github.com/bde-labs/psbt2-field-check) | Offline validator for BIP-370 PSBT version 2 structure, required and forbidden fields, value bounds, and locktime rules. |
 | [ptc-reconcile-check](https://github.com/bde-labs/ptc-reconcile-check) | Offline checker for synthetic Form 8962 Premium Tax Credit worksheets (2025-2026) and Table 2 verification. |
@@ -296,6 +304,7 @@ independent code review.
 | [request-fee-check](https://github.com/bde-labs/request-fee-check) | Replay made-up EIP-7002 and EIP-7251 request-contract blocks offline: recompute fees, reverts, queue state and drain time. |
 | [retro-plays-check](https://github.com/bde-labs/retro-plays-check) | Offline checker for synthetic Retrosheet-format play-by-play CSV rows and optional gameinfo reconciliation. |
 | [rrsig-rr-check](https://github.com/bde-labs/rrsig-rr-check) | Check one saved RRSIG line for covered type, algorithm status, times, signer, and signature length. |
+| [s10-check](https://github.com/bde-labs/s10-check) | Check one saved 13-character UPU S10 identifier offline. |
 | [safe-batch-check](https://github.com/bde-labs/safe-batch-check) | Check saved Safe Transaction Builder batch JSON files for checksum, address, calldata and selector faults before signing. |
 | [safetensors-header-check](https://github.com/bde-labs/safetensors-header-check) | Check the header of a .safetensors file for holes, overlaps, size and dtype faults without loading tensor data. |
 | [sarif-upload-check](https://github.com/bde-labs/sarif-upload-check) | Offline checker for selected SARIF properties in GitHub code scanning uploads. |
@@ -305,12 +314,14 @@ independent code review.
 | [scte35-event-check](https://github.com/bde-labs/scte35-event-check) | Offline checker for synthetic SCTE 35 Part 1 and Part 2 cue messages, CRC framing, and event counters. |
 | [se-tax-check](https://github.com/bde-labs/se-tax-check) | Recompute 2026 Schedule SE self-employment tax line by line and flag each stated line that disagrees, with the likely wrong step. |
 | [security-id-check](https://github.com/bde-labs/security-id-check) | Offline validator for synthetic ISIN, CUSIP, FIGI, and SEDOL security identifier records in CSV or JSON. |
+| [sink-rr-check](https://github.com/bde-labs/sink-rr-check) | Check one saved SINK presentation line: two coding octets and base64 data. |
 | [spdx-doc-check](https://github.com/bde-labs/spdx-doc-check) | Offline checker for synthetic SPDX 2.3.1 JSON SBOM files with optional CISA 2026 field presence reporting. |
 | [srv-rr-check](https://github.com/bde-labs/srv-rr-check) | Reports whether one saved DNS SRV line has a legal priority, weight, port, and target. |
 | [ss-taxable-check](https://github.com/bde-labs/ss-taxable-check) | Recompute IRS Publication 915 Worksheet 1 taxable Social Security benefits with exact fractions and name the wrong line. |
 | [sse-stream-check](https://github.com/bde-labs/sse-stream-check) | Replay saved Server-Sent Events streams by the WHATWG rules and name the parsing shortcut behind a wrong event count. |
 | [sshfp-rr-check](https://github.com/bde-labs/sshfp-rr-check) | Check one saved SSHFP line for algorithm, fingerprint type, and hex length. |
 | [svcb-rr-check](https://github.com/bde-labs/svcb-rr-check) | Check a saved SVCB or HTTPS file for alias mode, duplicate keys, and parameter consistency. |
+| [systemd-time-span-check](https://github.com/bde-labs/systemd-time-span-check) | Check one saved systemd time span and print its microsecond total. |
 | [tap-report-check](https://github.com/bde-labs/tap-report-check) | Check one saved TAP 14 text report for version, plan, test point, and bailout rules. |
 | [tape-condition-check](https://github.com/bde-labs/tape-condition-check) | Rebuild consolidated high, low, last and volume from trade sale conditions (CTA and UTP tables) and flag a stated bar that disagrees. |
 | [tlsa-rr-check](https://github.com/bde-labs/tlsa-rr-check) | Check one saved TLSA line for usage, selector, matching type, and hash length. |
@@ -324,6 +335,7 @@ independent code review.
 | [vex-statement-check](https://github.com/bde-labs/vex-statement-check) | Offline completeness and consistency checker for OpenVEX 0.2.0 and CSAF 2.0/2.1 VEX documents. |
 | [vin-check](https://github.com/bde-labs/vin-check) | Check one saved 17-character VIN check digit offline. |
 | [voucher-rent-check](https://github.com/bde-labs/voucher-rent-check) | Offline verifier for synthetic HUD Housing Choice Voucher income, TTP, HAP, and 40% cap calculations. |
+| [xsd-duration-check](https://github.com/bde-labs/xsd-duration-check) | Check one saved XML Schema duration against the XSD 1.1 lexical expression. |
 | [zonemd-rr-check](https://github.com/bde-labs/zonemd-rr-check) | Reports whether one saved DNS ZONEMD line has a legal serial, scheme, hash algorithm, and digest length. |
 
 ## Get involved
