@@ -315,6 +315,7 @@ independent code review.
 | [vault-rounding-check](https://github.com/bde-labs/vault-rounding-check) | Offline checker that redoes ERC-4626 vault share and asset conversions in exact integers and flags rounding in the wrong direction. |
 | [verify-scope-check](https://github.com/bde-labs/verify-scope-check) | Offline checker that labels an agent's 'it works' claims as backed, proxy-only or unbacked from a JSON Lines event timeline. |
 | [vex-statement-check](https://github.com/bde-labs/vex-statement-check) | Offline completeness and consistency checker for OpenVEX 0.2.0 and CSAF 2.0/2.1 VEX documents. |
+| [vin-check](https://github.com/bde-labs/vin-check) | Check one saved 17-character VIN check digit offline. |
 | [voucher-rent-check](https://github.com/bde-labs/voucher-rent-check) | Offline verifier for synthetic HUD Housing Choice Voucher income, TTP, HAP, and 40% cap calculations. |
 | [zonemd-rr-check](https://github.com/bde-labs/zonemd-rr-check) | Reports whether one saved DNS ZONEMD line has a legal serial, scheme, hash algorithm, and digest length. |
 
