@@ -278,6 +278,7 @@ independent code review.
 | [nrc-table-check](https://github.com/bde-labs/nrc-table-check) | Offline consistency checker for U.S. Census New Residential Construction (NRC) permits, starts, and completions CSV tables. |
 | [nsec3-rr-check](https://github.com/bde-labs/nsec3-rr-check) | Check a saved NSEC3 RDATA line for field and type findings. |
 | [nsec3param-rr-check](https://github.com/bde-labs/nsec3param-rr-check) | Check one saved NSEC3PARAM line for hash algorithm, flags, iterations, and salt. |
+| [nxt-rr-check](https://github.com/bde-labs/nxt-rr-check) | Check one saved NXT line for the next name and the type bitmap. |
 | [openpgpkey-rr-check](https://github.com/bde-labs/openpgpkey-rr-check) | Check one saved OPENPGPKEY line for a single base64 key and its padding. |
 | [oracle-config-check](https://github.com/bde-labs/oracle-config-check) | Offline checker for oracle configuration files and common wiring errors. |
 | [osv-record-check](https://github.com/bde-labs/osv-record-check) | Check one saved OSV JSON record for schema 1.9.3 field rules. |
