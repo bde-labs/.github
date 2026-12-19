@@ -182,6 +182,7 @@ independent code review.
 | [caption-pair-check](https://github.com/bde-labs/caption-pair-check) | Compare one SRT file and one WebVTT file for the same captions, times, and words. |
 | [card-repayment-check](https://github.com/bde-labs/card-repayment-check) | Offline checker for synthetic credit card statement repayment disclosures and excess payment allocations. |
 | [card-yaml-check](https://github.com/bde-labs/card-yaml-check) | Offline validator for synthetic Hugging Face model and dataset card YAML front matter and eval files. |
+| [cas-rn-check](https://github.com/bde-labs/cas-rn-check) | Check one saved CAS Registry Number by its published remainder. |
 | [cashout-ltv-check](https://github.com/bde-labs/cashout-ltv-check) | Recheck synthetic conventional cash-out LTV, CLTV, HCLTV, and seasoning clocks. |
 | [cbor-det-check](https://github.com/bde-labs/cbor-det-check) | Offline RFC 8949 CBOR checker: well-formedness, deterministic encoding, NaN-key erratum, and a canonical rewriter. |
 | [cctp-message-check](https://github.com/bde-labs/cctp-message-check) | Offline checker for synthetic CCTP V2 emitted and attested message pairs and receive contexts. |
@@ -199,10 +200,13 @@ independent code review.
 | [cot-legacy-check](https://github.com/bde-labs/cot-legacy-check) | Offline checker for CFTC Legacy Futures Only Commitments of Traders (COT) row identities, weekly changes, and release dates. |
 | [csv-formula-scan](https://github.com/bde-labs/csv-formula-scan) | Report CSV cells that a spreadsheet may treat as a formula, without editing the file. |
 | [csync-rr-check](https://github.com/bde-labs/csync-rr-check) | Check a saved CSYNC record line offline. |
+| [cve-id-check](https://github.com/bde-labs/cve-id-check) | Check one saved CVE identifier against the published record-schema pattern. |
 | [cvss-score-check](https://github.com/bde-labs/cvss-score-check) | Offline CVSS v3.1 vector parser and Base/Temporal score and severity band verifier. |
 | [da-row-check](https://github.com/bde-labs/da-row-check) | Check made-up digital-asset sale rows against the written IRS 2026 Form 1099-DA box rules. |
 | [device-grant-check](https://github.com/bde-labs/device-grant-check) | Offline checker for saved OAuth 2.0 device-flow transcripts: RFC 8628 fields, user-code entropy and polling. |
 | [dname-rr-check](https://github.com/bde-labs/dname-rr-check) | Check one saved DNAME line for a single absolute domain name. |
+| [dns-name-text-check](https://github.com/bde-labs/dns-name-text-check) | Check one absolute DNS name in master-file text for escapes, label size, and wire length. |
+| [doa-rr-check](https://github.com/bde-labs/doa-rr-check) | Check one saved DOA presentation line: enterprise, type, location, media type, and base64. |
 | [ds-rr-check](https://github.com/bde-labs/ds-rr-check) | Check one saved DS line for key tag, algorithm, digest type, and hex length. |
 | [dst-xmp-check](https://github.com/bde-labs/dst-xmp-check) | Check synthetic XMP files for IPTC Digital Source Type and 2025.1 AI field shape. |
 | [dti-rule-check](https://github.com/bde-labs/dti-rule-check) | Recheck made-up borrower files for front-end and back-end ratios under one declared agency. |
