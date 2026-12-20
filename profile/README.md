@@ -300,6 +300,7 @@ independent code review.
 | [oracle-config-check](https://github.com/bde-labs/oracle-config-check) | Offline checker for oracle configuration files and common wiring errors. |
 | [orcid-check](https://github.com/bde-labs/orcid-check) | Check one saved ORCID https URI against the published checksum loop. |
 | [osv-record-check](https://github.com/bde-labs/osv-record-check) | Check one saved OSV JSON record for schema 1.9.3 field rules. |
+| [pl-nip-check](https://github.com/bde-labs/pl-nip-check) | Check one saved Polish TIN offline. |
 | [psbt2-field-check](https://github.com/bde-labs/psbt2-field-check) | Offline validator for BIP-370 PSBT version 2 structure, required and forbidden fields, value bounds, and locktime rules. |
 | [ptc-reconcile-check](https://github.com/bde-labs/ptc-reconcile-check) | Offline checker for synthetic Form 8962 Premium Tax Credit worksheets (2025-2026) and Table 2 verification. |
 | [punycode-check](https://github.com/bde-labs/punycode-check) | Strict offline RFC 3492 Punycode codec and RFC 5890/5891 A-label, U-label and domain-name checker. |
