@@ -190,6 +190,7 @@ independent code review.
 | [claude-settings-check](https://github.com/bde-labs/claude-settings-check) | Lint a Claude Code settings.json for permission rules and hook matchers that never match. |
 | [clob-order-check](https://github.com/bde-labs/clob-order-check) | Recheck a synthetic prediction-market order, book, and response offline. |
 | [closing-proration-check](https://github.com/bde-labs/closing-proration-check) | Recheck synthetic closing-sheet per diem, prepaid days, and prorations. |
+| [cnpj-check](https://github.com/bde-labs/cnpj-check) | Check one saved Brazilian CNPJ offline. |
 | [cobertura-report-check](https://github.com/bde-labs/cobertura-report-check) | Combine saved Cobertura XML reports and count each source line once. |
 | [codeowners-check](https://github.com/bde-labs/codeowners-check) | Offline linter, owner resolver, and diff checker for GitHub and GitLab CODEOWNERS files. |
 | [coinsurance-check](https://github.com/bde-labs/coinsurance-check) | Check made-up commercial property claim worksheets for coinsurance, deductible order, and agreed-value arithmetic. |
