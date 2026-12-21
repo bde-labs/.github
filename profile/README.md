@@ -266,6 +266,7 @@ independent code review.
 | [jcs-canon-check](https://github.com/bde-labs/jcs-canon-check) | Offline RFC 8785 JSON canonicalizer: exact signing bytes, SHA-256, and I-JSON input checks. |
 | [jp-corp-num-check](https://github.com/bde-labs/jp-corp-num-check) | Check one saved Japanese corporate number offline. |
 | [jv-waterfall-check](https://github.com/bde-labs/jv-waterfall-check) | Recheck a joint-venture distribution waterfall tier by tier, to the cent. |
+| [k8s-error-goroutine-check](https://github.com/bde-labs/k8s-error-goroutine-check) | Keep the non-nil messages from a list of goroutine results, and print them in byte order. |
 | [l32-rr-check](https://github.com/bde-labs/l32-rr-check) | Check one saved L32 line for a 16-bit preference and four decimal locator octets. |
 | [lease-schedule-check](https://github.com/bde-labs/lease-schedule-check) | Recheck a lessee lease schedule against ASC 842 classification and payment math. |
 | [lending-risk-check](https://github.com/bde-labs/lending-risk-check) | Recheck made-up Aave-style and Comet-style lending risk numbers from local JSON. |
