@@ -164,6 +164,7 @@ independent code review.
 | [async-vault-check](https://github.com/bde-labs/async-vault-check) | Offline shape check for an ERC-7540 vault ABI and its ERC-165 interface ids. |
 | [auth-tuple-check](https://github.com/bde-labs/auth-tuple-check) | Offline check of synthetic EIP-7702 authorization tuples before they are signed. |
 | [bai2-control-check](https://github.com/bde-labs/bai2-control-check) | Offline checker for trailer totals, record counts, signs, and type codes in one saved BAI2 cash-management file. |
+| [bankgirot-mod11-check](https://github.com/bde-labs/bankgirot-mod11-check) | Check one saved Swedish bank-account modulus-11 digit string. |
 | [base-enc-check](https://github.com/bde-labs/base-enc-check) | Strict RFC 4648 checker for base64, base64url, base32, base32hex and hex strings: alphabet, padding and pad bits. |
 | [batch-file-check](https://github.com/bde-labs/batch-file-check) | Offline validator and ID reconciler for OpenAI and Anthropic batch API request and result files. |
 | [bcs-canon-check](https://github.com/bde-labs/bcs-canon-check) | Offline checker for canonical Binary Canonical Serialization (BCS) bytes against declared schemas. |
