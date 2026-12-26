@@ -338,6 +338,7 @@ independent code review.
 | [tape-condition-check](https://github.com/bde-labs/tape-condition-check) | Rebuild consolidated high, low, last and volume from trade sale conditions (CTA and UTP tables) and flag a stated bar that disagrees. |
 | [tlsa-rr-check](https://github.com/bde-labs/tlsa-rr-check) | Check one saved TLSA line for usage, selector, matching type, and hash length. |
 | [trec-days-check](https://github.com/bde-labs/trec-days-check) | Offline deadline calculator and verifier for synthetic Texas TREC form 20-19 paragraph 5 contract dates. |
+| [tw-ban-check](https://github.com/bde-labs/tw-ban-check) | Check one saved Taiwan business administration number offline. |
 | [uri-rr-check](https://github.com/bde-labs/uri-rr-check) | Reports whether one saved DNS URI line has a legal priority, weight, and quoted target. |
 | [uuid-check](https://github.com/bde-labs/uuid-check) | Offline RFC 9562 UUID parser and list checker: versions, timestamps, name-based rebuilds and errata-corrected vectors. |
 | [va-loan-math-check](https://github.com/bde-labs/va-loan-math-check) | Offline recheck of VA home-loan math on JSON loan files: funding fee, guaranty and entitlement, down payment and residual income. |
@@ -349,7 +350,6 @@ independent code review.
 | [voucher-rent-check](https://github.com/bde-labs/voucher-rent-check) | Offline verifier for synthetic HUD Housing Choice Voucher income, TTP, HAP, and 40% cap calculations. |
 | [xsd-duration-check](https://github.com/bde-labs/xsd-duration-check) | Check one saved XML Schema duration against the XSD 1.1 lexical expression. |
 | [zonemd-rr-check](https://github.com/bde-labs/zonemd-rr-check) | Reports whether one saved DNS ZONEMD line has a legal serial, scheme, hash algorithm, and digest length. |
-
 ## Get involved
 
 Have an idea for a new check, hit a real-world edge case, or want to collaborate
