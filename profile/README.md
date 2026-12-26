@@ -280,6 +280,8 @@ independent code review.
 | [loss-draft-check](https://github.com/bde-labs/loss-draft-check) | Check mortgage insurance loss-draft repair draws against one restated rule set. |
 | [lossmit-timeline-check](https://github.com/bde-labs/lossmit-timeline-check) | Check mortgage servicing dates against Regulation X loss-mitigation timing rules. |
 | [loudness-report-check](https://github.com/bde-labs/loudness-report-check) | Compare delivery-report loudness claims with an ITU-R BS.1770-5 measurement of a local WAV. |
+| [lt-entity-check](https://github.com/bde-labs/lt-entity-check) | Check one saved Lithuanian legal entity code offline. |
+| [lu-entity-check](https://github.com/bde-labs/lu-entity-check) | Check one saved Luxembourg entity identifier offline. |
 | [luld-band-check](https://github.com/bde-labs/luld-band-check) | Recheck US equity Limit Up-Limit Down bands from local settings and events. |
 | [mcp-shot-code-check](https://github.com/bde-labs/mcp-shot-code-check) | Offline validator for Match Charting Project tennis CSV structure, shot-code grammar, serve pairs, and winner parity. |
 | [mic-ref-check](https://github.com/bde-labs/mic-ref-check) | Offline checker for trade Market Identifier Codes (MICs) against a local ISO 10383 registry CSV. |
