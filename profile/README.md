@@ -168,6 +168,7 @@ independent code review.
 | [base-enc-check](https://github.com/bde-labs/base-enc-check) | Strict RFC 4648 checker for base64, base64url, base32, base32hex and hex strings: alphabet, padding and pad bits. |
 | [batch-file-check](https://github.com/bde-labs/batch-file-check) | Offline validator and ID reconciler for OpenAI and Anthropic batch API request and result files. |
 | [bcs-canon-check](https://github.com/bde-labs/bcs-canon-check) | Offline checker for canonical Binary Canonical Serialization (BCS) bytes against declared schemas. |
+| [be-ogm-check](https://github.com/bde-labs/be-ogm-check) | Check one saved Belgian structured communication with modulo 97. |
 | [bitcoin-uri-check](https://github.com/bde-labs/bitcoin-uri-check) | Offline checker for synthetic bitcoin: payment links against BIP 321. |
 | [blob-fee-check](https://github.com/bde-labs/blob-fee-check) | Offline recheck of synthetic Ethereum blob-fee headers against a declared chainspec. |
 | [bolt11-check](https://github.com/bde-labs/bolt11-check) | Offline BOLT 11 Lightning invoice decoder and validator with secp256k1 signature recovery. |
