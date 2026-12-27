@@ -300,6 +300,7 @@ independent code review.
 | [nfip-premium-check](https://github.com/bde-labs/nfip-premium-check) | Check flood insurance premium arithmetic in synthetic declarations. |
 | [nfl-pbp-check](https://github.com/bde-labs/nfl-pbp-check) | Offline consistency checker for synthetic 372-column nflverse-format play-by-play CSV files. |
 | [nid-rr-check](https://github.com/bde-labs/nid-rr-check) | Check one saved NID line for a 16-bit preference and a 64-bit node identifier. |
+| [nl-account-check](https://github.com/bde-labs/nl-account-check) | Check one saved Dutch account number with the 11-proof and reject a Postbank number. |
 | [no-org-check](https://github.com/bde-labs/no-org-check) | Check one saved Norwegian organisation number offline. |
 | [nrc-table-check](https://github.com/bde-labs/nrc-table-check) | Offline consistency checker for U.S. Census New Residential Construction (NRC) permits, starts, and completions CSV tables. |
 | [nsec3-rr-check](https://github.com/bde-labs/nsec3-rr-check) | Check a saved NSEC3 RDATA line for field and type findings. |
