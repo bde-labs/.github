@@ -270,6 +270,7 @@ independent code review.
 | [jp-corp-num-check](https://github.com/bde-labs/jp-corp-num-check) | Check one saved Japanese corporate number offline. |
 | [jv-waterfall-check](https://github.com/bde-labs/jv-waterfall-check) | Recheck a joint-venture distribution waterfall tier by tier, to the cent. |
 | [k8s-error-goroutine-check](https://github.com/bde-labs/k8s-error-goroutine-check) | Keep the non-nil messages from a list of goroutine results, and print them in byte order. |
+| [k8s-minimum-check](https://github.com/bde-labs/k8s-minimum-check) | Check that one integer is at least a stated lower bound. |
 | [kid-mod11-check](https://github.com/bde-labs/kid-mod11-check) | Check one saved Norwegian KID with modulus 11 offline. |
 | [l32-rr-check](https://github.com/bde-labs/l32-rr-check) | Check one saved L32 line for a 16-bit preference and four decimal locator octets. |
 | [lease-schedule-check](https://github.com/bde-labs/lease-schedule-check) | Recheck a lessee lease schedule against ASC 842 classification and payment math. |
@@ -314,6 +315,7 @@ independent code review.
 | [punycode-check](https://github.com/bde-labs/punycode-check) | Strict offline RFC 3492 Punycode codec and RFC 5890/5891 A-label, U-label and domain-name checker. |
 | [px-rr-check](https://github.com/bde-labs/px-rr-check) | Check one saved PX line for a 16-bit preference and two absolute domain names. |
 | [qof-test-check](https://github.com/bde-labs/qof-test-check) | Offline arithmetic checker for synthetic Form 8996 Qualified Opportunity Fund 90% asset test, penalty, and improvement schedules. |
+| [qr-reference-check](https://github.com/bde-labs/qr-reference-check) | Check one saved Swiss QR reference with modulo 10 recursive. |
 | [request-fee-check](https://github.com/bde-labs/request-fee-check) | Replay made-up EIP-7002 and EIP-7251 request-contract blocks offline: recompute fees, reverts, queue state and drain time. |
 | [retro-plays-check](https://github.com/bde-labs/retro-plays-check) | Offline checker for synthetic Retrosheet-format play-by-play CSV rows and optional gameinfo reconciliation. |
 | [rrsig-rr-check](https://github.com/bde-labs/rrsig-rr-check) | Check one saved RRSIG line for covered type, algorithm status, times, signer, and signature length. |
